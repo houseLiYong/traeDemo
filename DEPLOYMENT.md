@@ -46,7 +46,10 @@ Render也提供免费层，适合静态和动态应用。
    - 选择"Web Service"
    - 构建设置：
      - Build Command: `pip install -r requirements.txt`
-     - Start Command: `python app.py`
+     - Start Command: `gunicorn app:app --bind 0.0.0.0:$PORT --workers 2`
+   - 环境变量：
+     - 添加 `PORT=5000`
+     - 添加 `FLASK_ENV=production`
 3. **部署**
 
 ---

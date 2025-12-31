@@ -28,11 +28,11 @@ COPY . .
 RUN mkdir -p /app/backups /app/logs
 
 # 暴露端口
-EXPOSE $PORT
+EXPOSE 5000
 
 # 健康检查
 HEALTHCHECK --interval=30s --timeout=30s --start-period=5s --retries=3 \
-    CMD curl -f http://localhost:$PORT/ || exit 1
+    CMD curl -f http://localhost:5000/ || exit 1
 
 # 启动应用
-CMD ["gunicorn", "app:app", "--bind", "0.0.0.0:$PORT", "--workers", "4", "--timeout", "120"]
+CMD ["gunicorn", "app:app", "--bind", "0.0.0.0:5000", "--workers", "4", "--timeout", "120"]
