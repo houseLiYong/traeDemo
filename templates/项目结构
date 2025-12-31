@@ -1,0 +1,12 @@
+templates/
+├── base.html          # 基础模板
+├── index.html         # 首页
+├── vegetables.html    # 蔬菜品种管理
+├── plantings.html     # 种植记录管理  
+├── prices.html        # 价格记录管理
+├── pesticides.html    # 农药使用管理
+└── harvests.html      # 采摘记录管理
+
+static/
+├── style.css          # 样式文件
+└── app.js            # JavaScript核心功能

@@ -1,0 +1,566 @@
+{% extends "base.html" %}
+
+{% block title %}农药使用管理 - 蔬菜种植管理系统{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="bi bi-shield-check"></i> 农药使用管理</h2>
+            <button class="btn btn-success" onclick="showAddPesticideModal()">
+                <i class="bi bi-plus-circle"></i> 添加农药记录
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 搜索和筛选 -->
+    <div class="col-12 mb-3">
+        <div class="card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <select class="form-select" id="vegetableFilter" onchange="filterData()">
+                            <option value="">所有蔬菜</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <select class="form-select" id="pesticideFilter" onchange="filterData()">
+                            <option value="">所有农药</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" class="form-control" id="dateFilter" onchange="filterData()">
+                    </div>
+                    <div class="col-md-3">
+                        <div class="search-box">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" class="form-control" id="searchInput" placeholder="搜索农药记录..." onkeyup="searchPesticides()">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 农药使用记录列表 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-list"></i> 农药使用记录列表</h5>
+            </div>
+            <div class="card-body p-0">
+                <div id="pesticidesTable"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 统计卡片 -->
+<div class="row mt-4">
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalRecords">0</div>
+            <div class="stats-label">使用记录数</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalPesticides">0</div>
+            <div class="stats-label">农药品种数</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalQuantity">0</div>
+            <div class="stats-label">总用量(g)</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="lastUsage">-</div>
+            <div class="stats-label">最近使用</div>
+        </div>
+    </div>
+</div>
+
+<!-- 农药使用统计图 -->
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-bar-chart"></i> 农药使用统计</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="chart-container">
+                            <canvas id="pesticideUsageChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="chart-container">
+                            <canvas id="quantityChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let pesticidesTable;
+let allPesticides = [];
+let allVegetables = [];
+
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', function() {
+    loadVegetables();
+    loadPesticides();
+});
+
+// 加载蔬菜数据
+async function loadVegetables() {
+    try {
+        const data = await api.get('/api/vegetables');
+        allVegetables = data;
+        populateVegetableFilter(data);
+    } catch (error) {
+        console.error('加载蔬菜数据失败:', error);
+    }
+}
+
+// 加载农药使用记录
+async function loadPesticides() {
+    try {
+        const data = await api.get('/api/pesticides');
+        allPesticides = data;
+        updateStatistics(data);
+        initTable(data);
+        updateCharts(data);
+        populatePesticideFilter(data);
+    } catch (error) {
+        console.error('加载农药记录失败:', error);
+        showAlert('加载数据失败，请稍后重试', 'danger');
+    }
+}
+
+// 初始化表格
+function initTable(data) {
+    console.log('初始化表格数据:', data);
+    const columns = [
+        { key: 'vegetable_name', title: '蔬菜名称' },
+        { key: 'pesticide_name', title: '农药名称' },
+        { key: 'application_date', title: '使用日期' },
+        { 
+            key: 'dosage', 
+            title: '用量',
+            render: function(value) {
+                return `${value}g`;
+            }
+        },
+        { key: 'unit', title: '单位' },
+        { key: 'application_method', title: '施药方法' },
+        {
+            key: 'created_at',
+            title: '记录时间',
+            render: function(value) {
+                return Utils.formatDateTime(value);
+            }
+        },
+        {
+            key: 'notes',
+            title: '备注',
+            render: function(value) {
+                return value ? `<span title="${value}">${value.length > 20 ? value.substring(0, 20) + '...' : value}</span>` : '';
+            }
+        }
+    ];
+    
+    const actions = [
+        {
+            text: '编辑',
+            icon: 'pencil',
+            color: 'primary',
+            handler: 'editPesticide'
+        },
+        {
+            text: '删除',
+            icon: 'trash',
+            color: 'danger',
+            handler: 'deletePesticide'
+        }
+    ];
+    
+    pesticidesTable = new DataTable('pesticidesTable', columns, {
+        actions: actions,
+        sortable: true,
+        searchable: true
+    });
+    
+    pesticidesTable.setData(data);
+}
+
+// 填充蔬菜筛选器
+function populateVegetableFilter(vegetables) {
+    const filter = document.getElementById('vegetableFilter');
+    filter.innerHTML = '<option value="">所有蔬菜</option>';
+    
+    vegetables.forEach(veg => {
+        const option = document.createElement('option');
+        option.value = veg.id;
+        option.textContent = veg.name;
+        filter.appendChild(option);
+    });
+}
+
+// 填充农药筛选器
+function populatePesticideFilter(data) {
+    const filter = document.getElementById('pesticideFilter');
+    const pesticides = [...new Set(data.map(p => p.pesticide_name))];
+    
+    filter.innerHTML = '<option value="">所有农药</option>';
+    
+    pesticides.forEach(pesticide => {
+        const option = document.createElement('option');
+        option.value = pesticide;
+        option.textContent = pesticide;
+        filter.appendChild(option);
+    });
+}
+
+// 更新统计信息
+function updateStatistics(data) {
+    const total = data.length;
+    const pesticides = [...new Set(data.map(p => p.pesticide_name))];
+    const totalQuantity = data.reduce((sum, p) => sum + (parseFloat(p.quantity) || 0), 0);
+    
+    const lastUsage = data.length > 0 ? 
+        data.reduce((latest, p) => {
+            const date = new Date(p.application_date);
+            return date > latest ? date : latest;
+        }, new Date(data[0].application_date)) : null;
+    
+    document.getElementById('totalRecords').textContent = total;
+    document.getElementById('totalPesticides').textContent = pesticides.length;
+    document.getElementById('totalQuantity').textContent = totalQuantity.toFixed(2);
+    document.getElementById('lastUsage').textContent = lastUsage ? Utils.formatDate(lastUsage) : '-';
+}
+
+// 筛选数据
+function filterData() {
+    const vegetableFilter = document.getElementById('vegetableFilter').value;
+    const pesticideFilter = document.getElementById('pesticideFilter').value;
+    const dateFilter = document.getElementById('dateFilter').value;
+    const searchTerm = document.getElementById('searchInput').value;
+    
+    let filteredData = [...allPesticides];
+    console.log('原始数据:', filteredData);
+    if (vegetableFilter) {
+        filteredData = filteredData.filter(p => p.vegetable_id.toString() === vegetableFilter);
+    }
+    
+    if (pesticideFilter) {
+        filteredData = filteredData.filter(p => p.pesticide_name === pesticideFilter);
+    }
+    
+    if (dateFilter) {
+        filteredData = filteredData.filter(p => p.application_date === dateFilter);
+    }
+    
+    if (searchTerm) {
+        filteredData = filteredData.filter(p => 
+            p.vegetable_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            p.pesticide_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            (p.target_pest && p.target_pest.toLowerCase().includes(searchTerm.toLowerCase())) ||
+            (p.notes && p.notes.toLowerCase().includes(searchTerm.toLowerCase()))
+        );
+    }
+    
+    pesticidesTable.setData(filteredData);
+    updateCharts(filteredData);
+}
+
+// 搜索农药记录
+function searchPesticides() {
+    filterData();
+}
+
+// 更新图表
+function updateCharts(data) {
+    updateUsageChart(data);
+    updateQuantityChart(data);
+}
+
+// 更新农药使用频次图表
+function updateUsageChart(data) {
+    if (data.length === 0) {
+        const ctx = document.getElementById('pesticideUsageChart');
+        if (ctx) {
+            ctx.parentElement.innerHTML = '<p class="text-muted text-center py-4">暂无数据可显示</p>';
+        }
+        return;
+    }
+    
+    // 按农药统计使用次数
+    const pesticideCounts = {};
+    data.forEach(record => {
+        const name = record.pesticide_name;
+        pesticideCounts[name] = (pesticideCounts[name] || 0) + 1;
+    });
+    
+    const labels = Object.keys(pesticideCounts);
+    const counts = Object.values(pesticideCounts);
+    
+    chartManager.createBarChart('pesticideUsageChart', {
+        labels: labels,
+        datasets: [{
+            label: '使用次数',
+            data: counts,
+            backgroundColor: 'rgba(75, 192, 192, 0.8)',
+            borderColor: 'rgba(75, 192, 192, 1)',
+            borderWidth: 1
+        }]
+    }, {
+        title: '农药使用频次统计',
+        beginAtZero: true
+    });
+}
+
+// 更新用量统计图表
+function updateQuantityChart(data) {
+    if (data.length === 0) {
+        const ctx = document.getElementById('quantityChart');
+        if (ctx) {
+            ctx.parentElement.innerHTML = '<p class="text-muted text-center py-4">暂无数据可显示</p>';
+        }
+        return;
+    }
+    
+    // 按农药统计总用量
+    const pesticideQuantities = {};
+    data.forEach(record => {
+        const name = record.pesticide_name;
+        pesticideQuantities[name] = (pesticideQuantities[name] || 0) + (parseFloat(record.quantity) || 0);
+    });
+    
+    const labels = Object.keys(pesticideQuantities);
+    const quantities = Object.values(pesticideQuantities);
+    
+    chartManager.createDoughnutChart('quantityChart', {
+        labels: labels,
+        datasets: [{
+            label: '用量(g)',
+            data: quantities,
+            backgroundColor: [
+                'rgba(255, 99, 132, 0.8)',
+                'rgba(54, 162, 235, 0.8)',
+                'rgba(255, 205, 86, 0.8)',
+                'rgba(75, 192, 192, 0.8)',
+                'rgba(153, 102, 255, 0.8)',
+                'rgba(255, 159, 64, 0.8)'
+            ]
+        }]
+    }, {
+        title: '农药用量分布'
+    });
+}
+
+// 显示添加农药记录模态框
+function showAddPesticideModal() {
+    const fields = [
+        {
+            name: 'planting_id',
+            label: '种植批次',
+            type: 'select',
+            required: true,
+            options: [] // 将在加载时填充
+        },
+        {
+            name: 'pesticide_name',
+            label: '农药名称',
+            type: 'text',
+            required: true,
+            placeholder: '请输入农药名称'
+        },
+        {
+            name: 'application_date',
+            label: '使用日期',
+            type: 'date',
+            required: true
+        },
+        {
+            name: 'dosage',
+            label: '用量',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            placeholder: '请输入用量'
+        },
+        {
+            name: 'unit',
+            label: '单位',
+            type: 'text',
+            value: 'g'
+        },
+        {
+            name: 'application_method',
+            label: '施药方法',
+            type: 'text',
+            placeholder: '请输入施药方法，如：喷雾、喷洒等'
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            placeholder: '请输入备注信息'
+        }
+    ];
+    
+    api.get('/api/plantings').then(plantings => {
+        const options = plantings.map(p => ({
+            value: p.id,
+            text: `${p.vegetable_name} - ${p.planting_date}`
+        }));
+        
+        fields.find(f => f.name === 'planting_id').options = options;
+        
+        showFormModal('添加农药记录', fields, async function(data) {
+            // 检查种植批次选择
+            if (!data.planting_id || data.planting_id === '') {
+                throw new Error('请选择种植批次');
+            }
+            
+            // 检查其他必填字段
+            const errors = Utils.validateRequired(data, ['pesticide_name', 'application_date', 'dosage']);
+            if (errors.length > 0) {
+                throw new Error(errors.join(', '));
+            }
+            
+            // 确保planting_id是数字类型
+            data.planting_id = parseInt(data.planting_id);
+            
+            try {
+                const result = await api.post('/api/pesticides', data);
+                showAlert(result.message || '农药记录添加成功', 'success');
+                await loadPesticides();
+            } catch (error) {
+                throw new Error(error.message || '添加失败');
+            }
+        });
+    });
+}
+
+// 编辑农药记录
+function editPesticide(pesticide) {
+    const fields = [
+        {
+            name: 'planting_id',
+            label: '种植批次',
+            type: 'select',
+            required: true,
+            value: pesticide.planting_id,
+            options: [] // 将在加载时填充
+        },
+        {
+            name: 'pesticide_name',
+            label: '农药名称',
+            type: 'text',
+            required: true,
+            value: pesticide.pesticide_name
+        },
+        {
+            name: 'application_date',
+            label: '使用日期',
+            type: 'date',
+            required: true,
+            value: pesticide.application_date
+        },
+        {
+            name: 'dosage',
+            label: '用量',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            value: pesticide.dosage
+        },
+        {
+            name: 'unit',
+            label: '单位',
+            type: 'text',
+            value: pesticide.unit
+        },
+        {
+            name: 'application_method',
+            label: '施药方法',
+            type: 'text',
+            value: pesticide.application_method,
+            placeholder: '请输入施药方法，如：喷雾、喷洒等'
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            value: pesticide.notes
+        }
+    ];
+    
+    api.get('/api/plantings').then(plantings => {
+        const options = plantings.map(p => ({
+            value: p.id,
+            text: `${p.vegetable_name} - ${p.planting_date}`
+        }));
+        
+        fields.find(f => f.name === 'planting_id').options = options;
+        
+        showFormModal('编辑农药记录', fields, async function(data) {
+            // 检查种植批次选择
+            if (!data.planting_id || data.planting_id === '') {
+                throw new Error('请选择种植批次');
+            }
+            
+            // 检查其他必填字段
+            const errors = Utils.validateRequired(data, ['pesticide_name', 'application_date', 'dosage']);
+            if (errors.length > 0) {
+                throw new Error(errors.join(', '));
+            }
+            
+            // 确保planting_id是数字类型
+            data.planting_id = parseInt(data.planting_id);
+            
+            try {
+                const result = await api.put(`/api/pesticides/${pesticide.id}`, data);
+                showAlert(result.message || '农药记录更新成功', 'success');
+                await loadPesticides();
+            } catch (error) {
+                throw new Error(error.message || '更新失败');
+            }
+        });
+    });
+}
+
+// 删除农药记录
+async function deletePesticide(pesticide) {
+    const confirmed = await showConfirm(
+        `确定要删除“${pesticide.vegetable_name}”的农药记录吗？删除后无法恢复。`,
+        '删除确认'
+    );
+    
+    if (confirmed) {
+        try {
+            const result = await api.delete(`/api/pesticides/${pesticide.id}`);
+            showAlert(result.message || '农药记录删除成功', 'success');
+            await loadPesticides();
+        } catch (error) {
+            showAlert(error.message || '删除失败', 'danger');
+        }
+    }
+}
+</script>
+{% endblock %}

@@ -1,0 +1,280 @@
+{% extends "base.html" %}
+
+{% block title %}蔬菜种类管理 - 蔬菜种植管理系统{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="bi bi-tree"></i> 蔬菜种类管理</h2>
+            <button class="btn btn-success" onclick="showAddVegetableModal()">
+                <i class="bi bi-plus-circle"></i> 添加蔬菜品种
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 搜索和筛选 -->
+    <div class="col-12 mb-3">
+        <div class="card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="search-box">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" class="form-control" id="searchInput" placeholder="搜索蔬菜名称或品种..." onkeyup="searchVegetables()">
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <button class="btn btn-outline-secondary me-2" onclick="refreshData()">
+                            <i class="bi bi-arrow-clockwise"></i> 刷新
+                        </button>
+                        <button class="btn btn-outline-success" onclick="exportData()">
+                            <i class="bi bi-download"></i> 导出数据
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 蔬菜列表 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-list"></i> 蔬菜品种列表</h5>
+            </div>
+            <div class="card-body p-0">
+                <div id="vegetablesTable"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 统计卡片 -->
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="stats-card">
+            <div class="stats-number" id="totalVegetables">0</div>
+            <div class="stats-label">总蔬菜品种</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stats-card">
+            <div class="stats-number" id="activeVegetables">0</div>
+            <div class="stats-label">活跃品种</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stats-card">
+            <div class="stats-number" id="recentAdded">0</div>
+            <div class="stats-label">最近新增</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let vegetablesTable;
+let allVegetables = [];
+
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', function() {
+    loadVegetables();
+});
+
+// 加载蔬菜数据
+async function loadVegetables() {
+    try {
+        const data = await api.get('/api/vegetables');
+        allVegetables = data;
+        updateStatistics(data);
+        initTable(data);
+    } catch (error) {
+        console.error('加载蔬菜数据失败:', error);
+        showAlert('加载数据失败，请稍后重试', 'danger');
+    }
+}
+
+// 初始化表格
+function initTable(data) {
+    console.log('initTable data:', data);
+    const columns = [
+        { key: 'id', title: 'ID' },
+        { key: 'name', title: '蔬菜名称' },
+        { key: 'variety', title: '品种特性' },
+        { 
+            key: 'created_at', 
+            title: '创建时间',
+            render: function(value) {
+                return Utils.formatDateTime(value);
+            }
+        }
+    ];
+    
+    const actions = [
+        {
+            text: '编辑',
+            icon: 'pencil',
+            color: 'primary',
+            handler: 'editVegetable'
+        },
+        {
+            text: '删除',
+            icon: 'trash',
+            color: 'danger',
+            handler: 'deleteVegetable'
+        }
+    ];
+    
+    vegetablesTable = new DataTable('vegetablesTable', columns, {
+        actions: actions,
+        sortable: true,
+        searchable: true
+    });
+    
+    vegetablesTable.setData(data);
+}
+
+// 删除蔬菜
+async function deleteVegetable(vegetable) {
+    console.log('deleteVegetable vegetable:', vegetable);
+    try {
+        const result = await api.delete(`/api/vegetables/${vegetable.id}`);
+        showAlert(result.message || '蔬菜删除成功', 'success');
+        await loadVegetables(); // 重新加载数据
+    } catch (error) {
+        console.error('删除蔬菜失败:', error);
+        showAlert('删除蔬菜失败，请稍后重试', 'danger');
+    }
+}
+
+// 更新统计信息
+function updateStatistics(data) {
+    const total = data.length;
+    const recent = data.filter(v => {
+        const createdDate = new Date(v.created_at);
+        const thirtyDaysAgo = new Date();
+        thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
+        return createdDate >= thirtyDaysAgo;
+    }).length;
+    
+    document.getElementById('totalVegetables').textContent = total;
+    document.getElementById('activeVegetables').textContent = total; // 这里可以根据实际业务逻辑调整
+    document.getElementById('recentAdded').textContent = recent;
+}
+
+// 搜索蔬菜
+function searchVegetables() {
+    const searchTerm = document.getElementById('searchInput').value;
+    if (vegetablesTable) {
+        vegetablesTable.filter(searchTerm);
+    }
+}
+
+// 显示添加蔬菜模态框
+function showAddVegetableModal() {
+    const fields = [
+        {
+            name: 'name',
+            label: '蔬菜名称',
+            type: 'text',
+            required: true,
+            placeholder: '请输入蔬菜名称，如：西红柿'
+        },
+        {
+            name: 'variety',
+            label: '品种特性',
+            type: 'text',
+            placeholder: '请输入品种特性，如：大果型、中熟等'
+        }
+    ];
+    
+    showFormModal('添加蔬菜品种', fields, async function(data) {
+        // 验证数据
+        const errors = Utils.validateRequired(data, ['name']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.post('/api/vegetables', data);
+            showAlert(result.message || '蔬菜添加成功', 'success');
+            await loadVegetables(); // 重新加载数据
+        } catch (error) {
+            throw new Error(error.message || '添加失败');
+        }
+    });
+}
+
+// 编辑蔬菜
+function editVegetable(vegetable) {
+    const fields = [
+        {
+            name: 'name',
+            label: '蔬菜名称',
+            type: 'text',
+            required: true,
+            value: vegetable.name
+        },
+        {
+            name: 'variety',
+            label: '品种特性',
+            type: 'text',
+            value: vegetable.variety
+        }
+    ];
+    
+    showFormModal('编辑蔬菜品种', fields, async function(data) {
+        const errors = Utils.validateRequired(data, ['name']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.put(`/api/vegetables/${vegetable.id}`, data);
+            showAlert(result.message || '蔬菜更新成功', 'success');
+            await loadVegetables();
+        } catch (error) {
+            throw new Error(error.message || '更新失败');
+        }
+    });
+}
+
+// 删除蔬菜
+async function deleteVegetable(vegetable) {
+    console.log('deleteVegetable vegetable:', vegetable);
+    const confirmed = await showConfirm(
+        `确定要删除蔬菜“${vegetable.name}”吗？删除后无法恢复。`,
+        '删除确认'
+    );
+    
+    if (confirmed) {
+        try {
+            const result = await api.delete(`/api/vegetables/${vegetable.id}`);
+            showAlert(result.message || '蔬菜删除成功', 'success');
+            await loadVegetables();
+        } catch (error) {
+            showAlert(error.message || '删除失败', 'danger');
+        }
+    }
+}
+
+// 刷新数据
+async function refreshData() {
+    await loadVegetables();
+    showAlert('数据已刷新', 'info');
+}
+
+// 导出数据
+function exportData() {
+    const url = '/api/export?type=vegetables&format=excel';
+    window.open(url, '_blank');
+    showAlert('开始导出数据', 'info');
+}
+</script>
+{% endblock %}

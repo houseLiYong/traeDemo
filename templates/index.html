@@ -1,0 +1,286 @@
+{% extends "base.html" %}
+
+{% block title %}首页 - 蔬菜种植管理系统{% endblock %}
+
+{% block content %}
+<div class="row">
+    <!-- 欢迎信息 -->
+    <div class="col-12">
+        <div class="jumbotron bg-light p-4 rounded mb-4">
+            <h1 class="display-4">欢迎使用蔬菜种植管理系统</h1>
+            <p class="lead">科学管理，数据驱动，高效种植</p>
+            <hr class="my-4">
+            <p>为您提供完整的蔬菜种植数据管理和分析服务</p>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 快捷操作卡片 -->
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <i class="bi bi-flower1 text-success" style="font-size: 3rem;"></i>
+                </div>
+                <h5 class="card-title">蔬菜种类</h5>
+                <p class="card-text">管理您的蔬菜品种信息，建立种植数据库</p>
+                <a href="{{ url_for('vegetables') }}" class="btn btn-success">立即管理</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <i class="bi bi-tree text-success" style="font-size: 3rem;"></i>
+                </div>
+                <h5 class="card-title">种植记录</h5>
+                <p class="card-text">记录种植信息，跟踪生长周期和采摘计划</p>
+                <a href="{{ url_for('plantings') }}" class="btn btn-success">添加记录</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <i class="bi bi-currency-dollar text-success" style="font-size: 3rem;"></i>
+                </div>
+                <h5 class="card-title">价格记录</h5>
+                <p class="card-text">记录市场价格，分析价格趋势和销售时机</p>
+                <a href="{{ url_for('prices') }}" class="btn btn-success">记录价格</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <i class="bi bi-clipboard-data text-success" style="font-size: 3rem;"></i>
+                </div>
+                <h5 class="card-title">统计分析</h5>
+                <p class="card-text">数据可视化分析，产量价格趋势图表</p>
+                <a href="{{ url_for('statistics') }}" class="btn btn-success">查看分析</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 数据概览 -->
+    <div class="col-lg-8">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-bar-chart"></i> 数据概览</h5>
+            </div>
+            <div class="card-body">
+                <div class="row text-center">
+                    <div class="col-md-3">
+                        <h4 class="text-success" id="vegetableCount">-</h4>
+                        <p class="text-muted">蔬菜品种</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h4 class="text-success" id="plantingCount">-</h4>
+                        <p class="text-muted">种植记录</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h4 class="text-success" id="harvestCount">-</h4>
+                        <p class="text-muted">采摘记录</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h4 class="text-success" id="priceCount">-</h4>
+                        <p class="text-muted">价格记录</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 最近活动 -->
+    <div class="col-lg-4">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-clock-history"></i> 最近活动</h5>
+            </div>
+            <div class="card-body">
+                <div id="recentActivities">
+                    <p class="text-muted">正在加载最近活动...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <!-- 快捷功能 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-lightning"></i> 快捷功能</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <button class="btn btn-outline-success w-100" onclick="quickAddPlanting()">
+                            <i class="bi bi-plus-circle"></i> 快速添加种植记录
+                        </button>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <button class="btn btn-outline-success w-100" onclick="quickAddPrice()">
+                            <i class="bi bi-plus-circle"></i> 快速记录价格
+                        </button>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <button class="btn btn-outline-success w-100" onclick="quickAddHarvest()">
+                            <i class="bi bi-plus-circle"></i> 快速记录采摘
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <!-- 使用指南 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-question-circle"></i> 使用指南</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h6><i class="bi bi-1-circle text-success"></i> 第一步：添加蔬菜品种</h6>
+                        <p class="text-muted">在“数据管理”中添加您种植的蔬菜品种信息</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h6><i class="bi bi-2-circle text-success"></i> 第二步：记录种植信息</h6>
+                        <p class="text-muted">记录每批蔬菜的种植日期和计划采摘时间</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h6><i class="bi bi-3-circle text-success"></i> 第三步：记录日常数据</h6>
+                        <p class="text-muted">记录价格、农药使用和采摘数据</p>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <h6><i class="bi bi-4-circle text-success"></i> 第四步：数据分析</h6>
+                        <p class="text-muted">在统计分析中查看产量和价格趋势</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h6><i class="bi bi-5-circle text-success"></i> 第五步：数据导出</h6>
+                        <p class="text-muted">导出数据用于进一步分析和备份</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', function() {
+    loadDashboardData();
+});
+
+// 加载仪表盘数据
+function loadDashboardData() {
+    Promise.all([
+        fetch('/api/vegetables').then(r => r.json()),
+        fetch('/api/plantings').then(r => r.json()),
+        fetch('/api/harvests').then(r => r.json()),
+        fetch('/api/prices').then(r => r.json())
+    ]).then(([vegetables, plantings, harvests, prices]) => {
+        // 更新数据概览
+        document.getElementById('vegetableCount').textContent = vegetables.length;
+        document.getElementById('plantingCount').textContent = plantings.length;
+        document.getElementById('harvestCount').textContent = harvests.length;
+        document.getElementById('priceCount').textContent = prices.length;
+        
+        // 更新最近活动
+        updateRecentActivities(vegetables, plantings, harvests, prices);
+    }).catch(error => {
+        console.error('加载数据失败:', error);
+        showAlert('加载数据失败，请稍后重试', 'danger');
+    });
+}
+
+// 更新最近活动
+function updateRecentActivities(vegetables, plantings, harvests, prices) {
+    const activities = [];
+    
+    // 添加最近的活动
+    if (vegetables.length > 0) {
+        activities.push({
+            type: '蔬菜',
+            description: `新增蔬菜品种: ${vegetables[vegetables.length - 1].name}`,
+            time: vegetables[vegetables.length - 1].created_at
+        });
+    }
+    
+    if (plantings.length > 0) {
+        activities.push({
+            type: '种植',
+            description: `记录种植: ${plantings[0].vegetable_name} - ${plantings[0].planting_date}`,
+            time: plantings[0].created_at
+        });
+    }
+    
+    if (harvests.length > 0) {
+        activities.push({
+            type: '采摘',
+            description: `采摘记录: ${harvests[0].vegetable_name} - ${harvests[0].harvest_date}`,
+            time: harvests[0].created_at
+        });
+    }
+    
+    if (prices.length > 0) {
+        activities.push({
+            type: '价格',
+            description: `价格记录: ${prices[0].vegetable_name} - ${prices[0].price}元`,
+            time: prices[0].created_at
+        });
+    }
+    
+    // 按时间排序，取最新5条
+    activities.sort((a, b) => new Date(b.time) - new Date(a.time));
+    const recentActivities = activities.slice(0, 5);
+    
+    const container = document.getElementById('recentActivities');
+    if (recentActivities.length === 0) {
+        container.innerHTML = '<p class="text-muted">暂无最近活动</p>';
+    } else {
+        container.innerHTML = recentActivities.map(activity => `
+            <div class="d-flex align-items-center mb-2">
+                <div class="flex-shrink-0">
+                    <span class="badge bg-success">${activity.type}</span>
+                </div>
+                <div class="flex-grow-1 ms-2">
+                    <small class="text-muted">${activity.description}</small>
+                </div>
+            </div>
+        `).join('');
+    }
+}
+
+// 快捷功能
+function quickAddPlanting() {
+    window.location.href = '{{ url_for("plantings") }}';
+}
+
+function quickAddPrice() {
+    window.location.href = '{{ url_for("prices") }}';
+}
+
+function quickAddHarvest() {
+    window.location.href = '{{ url_for("harvests") }}';
+}
+</script>
+{% endblock %}

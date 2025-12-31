@@ -1,0 +1,458 @@
+{% extends "base.html" %}
+
+{% block title %}价格记录管理 - 蔬菜种植管理系统{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="bi bi-currency-dollar"></i> 价格记录管理</h2>
+            <button class="btn btn-success" onclick="showAddPriceModal()">
+                <i class="bi bi-plus-circle"></i> 添加价格记录
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 搜索和筛选 -->
+    <div class="col-12 mb-3">
+        <div class="card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <select class="form-select" id="vegetableFilter" onchange="filterData()">
+                            <option value="">所有蔬菜</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" class="form-control" id="startDate" placeholder="开始日期" onchange="filterData()">
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" class="form-control" id="endDate" placeholder="结束日期" onchange="filterData()">
+                    </div>
+                    <div class="col-md-3">
+                        <div class="search-box">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" class="form-control" id="searchInput" placeholder="搜索价格记录..." onkeyup="searchPrices()">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 价格记录列表 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-list"></i> 价格记录列表</h5>
+            </div>
+            <div class="card-body p-0">
+                <div id="pricesTable"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 统计卡片 -->
+<div class="row mt-4">
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalPrices">0</div>
+            <div class="stats-label">价格记录数</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="avgPrice">0</div>
+            <div class="stats-label">平均价格(元)</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="maxPrice">0</div>
+            <div class="stats-label">最高价格(元)</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="minPrice">0</div>
+            <div class="stats-label">最低价格(元)</div>
+        </div>
+    </div>
+</div>
+
+<!-- 价格趋势图 -->
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-graph-up"></i> 价格趋势图</h5>
+            </div>
+            <div class="card-body">
+                <div class="chart-container">
+                    <canvas id="priceChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let pricesTable;
+let allPrices = [];
+let allVegetables = [];
+
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', function() {
+    loadVegetables();
+    loadPrices();
+});
+
+// 加载蔬菜数据
+async function loadVegetables() {
+    try {
+        const data = await api.get('/api/vegetables');
+        allVegetables = data;
+        populateVegetableFilter(data);
+    } catch (error) {
+        console.error('加载蔬菜数据失败:', error);
+    }
+}
+
+// 加载价格记录
+async function loadPrices() {
+    try {
+        const data = await api.get('/api/prices');
+        allPrices = data;
+        updateStatistics(data);
+        initTable(data);
+        updatePriceChart(data);
+    } catch (error) {
+        console.error('加载价格记录失败:', error);
+        showAlert('加载数据失败，请稍后重试', 'danger');
+    }
+}
+
+// 初始化表格
+function initTable(data) {
+    const columns = [
+        { key: 'vegetable_name', title: '蔬菜名称' },
+        { key: 'price_date', title: '日期' },
+        { 
+            key: 'price', 
+            title: '价格',
+            render: function(value) {
+                return Utils.formatPrice(value);
+            }
+        },
+        { key: 'unit', title: '单位' },
+        { key: 'market_name', title: '市场名称' },
+        {
+            key: 'created_at',
+            title: '记录时间',
+            render: function(value) {
+                return Utils.formatDateTime(value);
+            }
+        }
+    ];
+    
+    const actions = [
+        {
+            text: '编辑',
+            icon: 'pencil',
+            color: 'primary',
+            handler: 'editPrice'
+        },
+        {
+            text: '删除',
+            icon: 'trash',
+            color: 'danger',
+            handler: 'deletePrice'
+        }
+    ];
+    
+    pricesTable = new DataTable('pricesTable', columns, {
+        actions: actions,
+        sortable: true,
+        searchable: true
+    });
+    
+    pricesTable.setData(data);
+}
+
+// 填充蔬菜筛选器
+function populateVegetableFilter(vegetables) {
+    const filter = document.getElementById('vegetableFilter');
+    filter.innerHTML = '<option value="">所有蔬菜</option>';
+    
+    vegetables.forEach(veg => {
+        const option = document.createElement('option');
+        option.value = veg.id;
+        option.textContent = veg.name;
+        filter.appendChild(option);
+    });
+}
+
+// 更新统计信息
+function updateStatistics(data) {
+    const total = data.length;
+    const prices = data.map(p => parseFloat(p.price)).filter(p => !isNaN(p));
+    
+    const avgPrice = prices.length > 0 ? (prices.reduce((sum, price) => sum + price, 0) / prices.length) : 0;
+    const maxPrice = prices.length > 0 ? Math.max(...prices) : 0;
+    const minPrice = prices.length > 0 ? Math.min(...prices) : 0;
+    
+    document.getElementById('totalPrices').textContent = total;
+    document.getElementById('avgPrice').textContent = avgPrice.toFixed(2);
+    document.getElementById('maxPrice').textContent = maxPrice.toFixed(2);
+    document.getElementById('minPrice').textContent = minPrice.toFixed(2);
+}
+
+// 筛选数据
+function filterData() {
+    const vegetableFilter = document.getElementById('vegetableFilter').value;
+    const startDate = document.getElementById('startDate').value;
+    const endDate = document.getElementById('endDate').value;
+    const searchTerm = document.getElementById('searchInput').value;
+    
+    let filteredData = [...allPrices];
+    
+    if (vegetableFilter) {
+        filteredData = filteredData.filter(p => p.vegetable_id.toString() === vegetableFilter);
+    }
+    
+    if (startDate) {
+        filteredData = filteredData.filter(p => p.price_date >= startDate);
+    }
+    
+    if (endDate) {
+        filteredData = filteredData.filter(p => p.price_date <= endDate);
+    }
+    
+    if (searchTerm) {
+        filteredData = filteredData.filter(p => 
+            p.vegetable_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            (p.market_name && p.market_name.toLowerCase().includes(searchTerm.toLowerCase()))
+        );
+    }
+    
+    pricesTable.setData(filteredData);
+    updatePriceChart(filteredData);
+}
+
+// 搜索价格记录
+function searchPrices() {
+    filterData();
+}
+
+// 更新价格图表
+function updatePriceChart(data) {
+    if (data.length === 0) {
+        const ctx = document.getElementById('priceChart');
+        if (ctx) {
+            const parent = ctx.parentElement;
+            parent.innerHTML = '<p class="text-muted text-center py-4">暂无数据可显示</p>';
+        }
+        return;
+    }
+    
+    // 按日期和蔬菜分组
+    const groupedData = {};
+    data.forEach(price => {
+        const key = `${price.vegetable_name}_${price.price_date}`;
+        if (!groupedData[key]) {
+            groupedData[key] = {
+                vegetable: price.vegetable_name,
+                date: price.price_date,
+                prices: []
+            };
+        }
+        groupedData[key].prices.push(parseFloat(price.price));
+    });
+    
+    // 转换为图表数据
+    const chartData = Object.values(groupedData);
+    
+    // 按蔬菜分组
+    const vegetableGroups = {};
+    chartData.forEach(item => {
+        if (!vegetableGroups[item.vegetable]) {
+            vegetableGroups[item.vegetable] = {
+                labels: [],
+                data: []
+            };
+        }
+        vegetableGroups[item.vegetable].labels.push(item.date);
+        vegetableGroups[item.vegetable].data.push(
+            item.prices.reduce((sum, price) => sum + price, 0) / item.prices.length
+        );
+    });
+    
+    // 生成颜色
+    const colors = [
+        'rgba(255, 99, 132, 0.8)',
+        'rgba(54, 162, 235, 0.8)',
+        'rgba(255, 205, 86, 0.8)',
+        'rgba(75, 192, 192, 0.8)',
+        'rgba(153, 102, 255, 0.8)',
+        'rgba(255, 159, 64, 0.8)'
+    ];
+    
+    const datasets = Object.keys(vegetableGroups).map((vegetable, index) => ({
+        label: vegetable,
+        data: vegetableGroups[vegetable].data,
+        borderColor: colors[index % colors.length],
+        backgroundColor: colors[index % colors.length].replace('0.8', '0.2'),
+        tension: 0.1
+    }));
+    
+    // 合并所有日期标签
+    const allDates = [...new Set(chartData.map(item => item.date))].sort();
+    
+    chartManager.createLineChart('priceChart', {
+        labels: allDates,
+        datasets: datasets
+    }, {
+        title: '蔬菜价格趋势图',
+        beginAtZero: false,
+        formatY: function(value) {
+            return `${value.toFixed(2)}元`;
+        }
+    });
+}
+
+// 显示添加价格记录模态框
+function showAddPriceModal() {
+    const fields = [
+        {
+            name: 'vegetable_id',
+            label: '蔬菜品种',
+            type: 'select',
+            required: true,
+            options: allVegetables.map(v => ({ value: v.id, text: v.name }))
+        },
+        {
+            name: 'price_date',
+            label: '价格日期',
+            type: 'date',
+            required: true
+        },
+        {
+            name: 'price',
+            label: '价格',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            placeholder: '请输入价格'
+        },
+        {
+            name: 'unit',
+            label: '价格单位',
+            type: 'text',
+            value: '元/斤'
+        },
+        {
+            name: 'market_name',
+            label: '市场名称',
+            type: 'text',
+            placeholder: '请输入市场名称'
+        }
+    ];
+    
+    showFormModal('添加价格记录', fields, async function(data) {
+        const errors = Utils.validateRequired(data, ['vegetable_id', 'price_date', 'price']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.post('/api/prices', data);
+            showAlert(result.message || '价格记录添加成功', 'success');
+            await loadPrices();
+        } catch (error) {
+            throw new Error(error.message || '添加失败');
+        }
+    });
+}
+
+// 编辑价格记录
+function editPrice(price) {
+    const fields = [
+        {
+            name: 'vegetable_id',
+            label: '蔬菜品种',
+            type: 'select',
+            required: true,
+            value: price.vegetable_id,
+            options: allVegetables.map(v => ({ value: v.id, text: v.name }))
+        },
+        {
+            name: 'price_date',
+            label: '价格日期',
+            type: 'date',
+            required: true,
+            value: price.price_date
+        },
+        {
+            name: 'price',
+            label: '价格',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            value: price.price
+        },
+        {
+            name: 'unit',
+            label: '价格单位',
+            type: 'text',
+            value: price.unit
+        },
+        {
+            name: 'market_name',
+            label: '市场名称',
+            type: 'text',
+            value: price.market_name
+        }
+    ];
+    
+    showFormModal('编辑价格记录', fields, async function(data) {
+        const errors = Utils.validateRequired(data, ['vegetable_id', 'price_date', 'price']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.put(`/api/prices/${price.id}`, data);
+            showAlert(result.message || '价格记录更新成功', 'success');
+            await loadPrices();
+        } catch (error) {
+            throw new Error(error.message || '更新失败');
+        }
+    });
+}
+
+// 删除价格记录
+async function deletePrice(price) {
+    const confirmed = await showConfirm(
+        `确定要删除“${price.vegetable_name}”的价格记录吗？删除后无法恢复。`,
+        '删除确认'
+    );
+    
+    if (confirmed) {
+        try {
+            const result = await api.delete(`/api/prices/${price.id}`);
+            showAlert(result.message || '价格记录删除成功', 'success');
+            await loadPrices();
+        } catch (error) {
+            showAlert(error.message || '删除失败', 'danger');
+        }
+    }
+}
+</script>
+{% endblock %}

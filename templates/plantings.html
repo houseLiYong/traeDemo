@@ -1,0 +1,448 @@
+{% extends "base.html" %}
+
+{% block title %}种植记录管理 - 蔬菜种植管理系统{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="bi bi-seedling"></i> 种植记录管理</h2>
+            <button class="btn btn-success" onclick="showAddPlantingModal()">
+                <i class="bi bi-plus-circle"></i> 添加种植记录
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 搜索和筛选 -->
+    <div class="col-12 mb-3">
+        <div class="card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <select class="form-select" id="vegetableFilter" onchange="filterData()">
+                            <option value="">所有蔬菜</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" class="form-control" id="dateFilter" onchange="filterData()">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="search-box">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" class="form-control" id="searchInput" placeholder="搜索种植记录..." onkeyup="searchPlantings()">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 种植记录列表 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-list"></i> 种植记录列表</h5>
+            </div>
+            <div class="card-body p-0">
+                <div id="plantingsTable"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 统计卡片 -->
+<div class="row mt-4">
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalPlantings">0</div>
+            <div class="stats-label">总种植记录</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalArea">0</div>
+            <div class="stats-label">总种植面积(亩)</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="completedPlantings">0</div>
+            <div class="stats-label">已完成</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="ongoingPlantings">0</div>
+            <div class="stats-label">进行中</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let plantingsTable;
+let allPlantings = [];
+let allVegetables = [];
+
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', function() {
+    loadVegetables();
+    loadPlantings();
+});
+
+// 加载蔬菜数据
+async function loadVegetables() {
+    try {
+        const data = await api.get('/api/vegetables');
+        allVegetables = data;
+        populateVegetableFilter(data);
+    } catch (error) {
+        console.error('加载蔬菜数据失败:', error);
+    }
+}
+
+// 加载种植记录
+async function loadPlantings() {
+    try {
+        const data = await api.get('/api/plantings');
+        allPlantings = data;
+        updateStatistics(data);
+        initTable(data);
+    } catch (error) {
+        console.error('加载种植记录失败:', error);
+        showAlert('加载数据失败，请稍后重试', 'danger');
+    }
+}
+
+// 初始化表格
+function initTable(data) {
+    console.log('初始化表格数据:', data);
+    const columns = [
+        { key: 'vegetable_name', title: '蔬菜名称' },
+        { key: 'planting_date', title: '种植日期' },
+        { 
+            key: 'planned_harvest_date', 
+            title: '计划采摘日期',
+            render: function(value) {
+                return value ? Utils.formatDate(value) : '未设置';
+            }
+        },
+        { 
+            key: 'actual_harvest_date', 
+            title: '实际采摘日期',
+            render: function(value) {
+                return value ? Utils.formatDate(value) : '未采摘';
+            }
+        },
+        { 
+            key: 'area', 
+            title: '种植面积(亩)',
+            render: function(value) {
+                return value ? `${parseFloat(value).toFixed(2)}` : '未设置';
+            }
+        },
+        {
+            key: 'status',
+            title: '状态',
+            render: function(value, row) {
+                if (row.actual_harvest_date) {
+                    return '<span class="badge bg-success">已完成</span>';
+                } else if (row.planned_harvest_date) {
+                    const plannedDate = new Date(row.planned_harvest_date);
+                    const today = new Date();
+                    if (plannedDate < today) {
+                        return '<span class="badge bg-warning">过期</span>';
+                    } else {
+                        return '<span class="badge bg-primary">进行中</span>';
+                    }
+                } else {
+                    return '<span class="badge bg-secondary">未设置</span>';
+                }
+            }
+        }
+    ];
+    
+    const actions = [
+        {
+            text: '编辑',
+            icon: 'pencil',
+            color: 'primary',
+            handler: 'editPlanting'
+        },
+        {
+            text: '采摘',
+            icon: 'basket',
+            color: 'success',
+            handler: 'addHarvestRecord'
+        },
+        {
+            text: '删除',
+            icon: 'trash',
+            color: 'danger',
+            handler: 'deletePlanting'
+        }
+    ];
+    
+    plantingsTable = new DataTable('plantingsTable', columns, {
+        actions: actions,
+        sortable: true,
+        searchable: true
+    });
+    
+    plantingsTable.setData(data);
+}
+
+// 填充蔬菜筛选器
+function populateVegetableFilter(vegetables) {
+    const filter = document.getElementById('vegetableFilter');
+    filter.innerHTML = '<option value="">所有蔬菜</option>';
+    
+    vegetables.forEach(veg => {
+        const option = document.createElement('option');
+        option.value = veg.id;
+        option.textContent = veg.name;
+        filter.appendChild(option);
+    });
+}
+
+// 更新统计信息
+function updateStatistics(data) {
+    const total = data.length;
+    const totalArea = data.reduce((sum, planting) => sum + (parseFloat(planting.area) || 0), 0);
+    const completed = data.filter(p => p.actual_harvest_date).length;
+    const ongoing = data.filter(p => !p.actual_harvest_date).length;
+    
+    document.getElementById('totalPlantings').textContent = total;
+    document.getElementById('totalArea').textContent = totalArea.toFixed(2);
+    document.getElementById('completedPlantings').textContent = completed;
+    document.getElementById('ongoingPlantings').textContent = ongoing;
+}
+
+// 筛选数据
+function filterData() {
+    const vegetableFilter = document.getElementById('vegetableFilter').value;
+    const dateFilter = document.getElementById('dateFilter').value;
+    const searchTerm = document.getElementById('searchInput').value;
+    
+    let filteredData = [...allPlantings];
+    
+    if (vegetableFilter) {
+        filteredData = filteredData.filter(p => p.vegetable_id.toString() === vegetableFilter);
+    }
+    
+    if (dateFilter) {
+        filteredData = filteredData.filter(p => p.planting_date === dateFilter);
+    }
+    
+    if (searchTerm) {
+        filteredData = filteredData.filter(p => 
+            p.vegetable_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            (p.notes && p.notes.toLowerCase().includes(searchTerm.toLowerCase()))
+        );
+    }
+    
+    plantingsTable.setData(filteredData);
+}
+
+// 搜索种植记录
+function searchPlantings() {
+    filterData();
+}
+
+// 显示添加种植记录模态框
+function showAddPlantingModal() {
+    const fields = [
+        {
+            name: 'vegetable_id',
+            label: '蔬菜品种',
+            type: 'select',
+            required: true,
+            options: allVegetables.map(v => ({ value: v.id, text: v.name }))
+        },
+        {
+            name: 'planting_date',
+            label: '种植日期',
+            type: 'date',
+            required: true
+        },
+        {
+            name: 'planned_harvest_date',
+            label: '计划采摘日期',
+            type: 'date'
+        },
+        {
+            name: 'area',
+            label: '种植面积(亩)',
+            type: 'number',
+            step: '0.01',
+            placeholder: '请输入种植面积'
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            placeholder: '请输入备注信息'
+        }
+    ];
+    
+    showFormModal('添加种植记录', fields, async function(data) {
+        const errors = Utils.validateRequired(data, ['vegetable_id', 'planting_date']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.post('/api/plantings', data);
+            showAlert(result.message || '种植记录添加成功', 'success');
+            await loadPlantings();
+        } catch (error) {
+            throw new Error(error.message || '添加失败');
+        }
+    });
+}
+
+// 编辑种植记录
+function editPlanting(planting) {
+    const fields = [
+        {
+            name: 'vegetable_id',
+            label: '蔬菜品种',
+            type: 'select',
+            required: true,
+            value: planting.vegetable_id,
+            options: allVegetables.map(v => ({ value: v.id, text: v.name }))
+        },
+        {
+            name: 'planting_date',
+            label: '种植日期',
+            type: 'date',
+            required: true,
+            value: planting.planting_date
+        },
+        {
+            name: 'planned_harvest_date',
+            label: '计划采摘日期',
+            type: 'date',
+            value: planting.planned_harvest_date
+        },
+        {
+            name: 'actual_harvest_date',
+            label: '实际采摘日期',
+            type: 'date',
+            value: planting.actual_harvest_date
+        },
+        {
+            name: 'area',
+            label: '种植面积(亩)',
+            type: 'number',
+            step: '0.01',
+            value: planting.area
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            value: planting.notes
+        }
+    ];
+    
+    showFormModal('编辑种植记录', fields, async function(data) {
+        const errors = Utils.validateRequired(data, ['vegetable_id', 'planting_date']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.put(`/api/plantings/${planting.id}`, data);
+            showAlert(result.message || '种植记录更新成功', 'success');
+            await loadPlantings();
+        } catch (error) {
+            throw new Error(error.message || '更新失败');
+        }
+    });
+}
+
+// 添加采摘记录
+function addHarvestRecord(planting) {
+    const fields = [
+        {
+            name: 'harvest_date',
+            label: '采摘日期',
+            type: 'date',
+            required: true
+        },
+        {
+            name: 'quantity',
+            label: '采摘数量',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            placeholder: '请输入采摘数量'
+        },
+        {
+            name: 'unit',
+            label: '单位',
+            type: 'text',
+            value: '斤'
+        },
+        {
+            name: 'quality_grade',
+            label: '质量等级',
+            type: 'select',
+            options: [
+                { value: '优等', text: '优等' },
+                { value: '良等', text: '良等' },
+                { value: '合格', text: '合格' },
+                { value: '不合格', text: '不合格' }
+            ]
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            placeholder: '请输入备注信息'
+        }
+    ];
+    
+    showFormModal(`添加采摘记录 - ${planting.vegetable_name}`, fields, async function(data) {
+        data.planting_id = planting.id;
+        
+        const errors = Utils.validateRequired(data, ['harvest_date', 'quantity']);
+        if (errors.length > 0) {
+            throw new Error(errors.join(', '));
+        }
+        
+        try {
+            const result = await api.post('/api/harvests', data);
+            showAlert(result.message || '采摘记录添加成功', 'success');
+            await loadPlantings();
+        } catch (error) {
+            throw new Error(error.message || '添加失败');
+        }
+    });
+}
+
+// 删除种植记录
+async function deletePlanting(planting) {
+    const confirmed = await showConfirm(
+        `确定要删除“${planting.vegetable_name}”的种植记录吗？删除后无法恢复。`,
+        '删除确认'
+    );
+    
+    if (confirmed) {
+        try {
+            const result = await api.delete(`/api/plantings/${planting.id}`);
+            showAlert(result.message || '种植记录删除成功', 'success');
+            await loadPlantings();
+        } catch (error) {
+            showAlert(error.message || '删除失败', 'danger');
+        }
+    }
+}
+</script>
+{% endblock %}

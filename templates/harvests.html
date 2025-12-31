@@ -1,0 +1,488 @@
+{% extends "base.html" %}
+
+{% block title %}采摘记录管理 - 蔬菜种植管理系统{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="bi bi-basket"></i> 采摘记录管理</h2>
+            <button class="btn btn-success" onclick="showAddHarvestModal()">
+                <i class="bi bi-plus-circle"></i> 添加采摘记录
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 搜索和筛选 -->
+    <div class="col-12 mb-3">
+        <div class="card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <select class="form-select" id="vegetableFilter" onchange="filterData()">
+                            <option value="">所有蔬菜</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" class="form-control" id="startDate" placeholder="开始日期" onchange="filterData()">
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" class="form-control" id="endDate" placeholder="结束日期" onchange="filterData()">
+                    </div>
+                    <div class="col-md-3">
+                        <div class="search-box">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" class="form-control" id="searchInput" placeholder="搜索采摘记录..." onkeyup="searchHarvests()">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- 采摘记录列表 -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-list"></i> 采摘记录列表</h5>
+            </div>
+            <div class="card-body p-0">
+                <div id="harvestsTable"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 统计卡片 -->
+<div class="row mt-4">
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalHarvests">0</div>
+            <div class="stats-label">采摘记录数</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="totalQuantity">0</div>
+            <div class="stats-label">总采摘量(斤)</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="avgQuantity">0</div>
+            <div class="stats-label">平均采摘量(斤)</div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stats-card">
+            <div class="stats-number" id="lastHarvest">-</div>
+            <div class="stats-label">最近采摘</div>
+        </div>
+    </div>
+</div>
+
+<!-- 采摘统计图 -->
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="bi bi-graph-up"></i> 采摘量统计</h5>
+            </div>
+            <div class="card-body">
+                <div class="chart-container">
+                    <canvas id="harvestChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let harvestsTable;
+let allHarvests = [];
+let allVegetables = [];
+
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', function() {
+    loadVegetables();
+    loadHarvests();
+});
+
+// 加载蔬菜数据
+async function loadVegetables() {
+    try {
+        const data = await api.get('/api/vegetables');
+        allVegetables = data;
+        populateVegetableFilter(data);
+    } catch (error) {
+        console.error('加载蔬菜数据失败:', error);
+    }
+}
+
+// 加载采摘记录
+async function loadHarvests() {
+    try {
+        const data = await api.get('/api/harvests');
+        allHarvests = data;
+        updateStatistics(data);
+        initTable(data);
+        updateHarvestChart(data);
+    } catch (error) {
+        console.error('加载采摘记录失败:', error);
+        showAlert('加载数据失败，请稍后重试', 'danger');
+    }
+}
+
+// 初始化表格
+function initTable(data) {
+    const columns = [
+        { key: 'vegetable_name', title: '蔬菜名称' },
+        { key: 'planting_date', title: '种植日期' },
+        { key: 'harvest_date', title: '采摘日期' },
+        { 
+            key: 'quantity', 
+            title: '采摘数量',
+            render: function(value) {
+                return Utils.formatQuantity(value);
+            }
+        },
+        { key: 'unit', title: '单位' },
+        { key: 'quality_grade', title: '质量等级' },
+        {
+            key: 'created_at',
+            title: '记录时间',
+            render: function(value) {
+                return Utils.formatDateTime(value);
+            }
+        }
+    ];
+    
+    const actions = [
+        {
+            text: '编辑',
+            icon: 'pencil',
+            color: 'primary',
+            handler: 'editHarvest'
+        },
+        {
+            text: '删除',
+            icon: 'trash',
+            color: 'danger',
+            handler: 'deleteHarvest'
+        }
+    ];
+    
+    harvestsTable = new DataTable('harvestsTable', columns, {
+        actions: actions,
+        sortable: true,
+        searchable: true
+    });
+    
+    harvestsTable.setData(data);
+}
+
+// 填充蔬菜筛选器
+function populateVegetableFilter(vegetables) {
+    const filter = document.getElementById('vegetableFilter');
+    filter.innerHTML = '<option value="">所有蔬菜</option>';
+    
+    vegetables.forEach(veg => {
+        const option = document.createElement('option');
+        option.value = veg.id;
+        option.textContent = veg.name;
+        filter.appendChild(option);
+    });
+}
+
+// 更新统计信息
+function updateStatistics(data) {
+    const total = data.length;
+    const totalQuantity = data.reduce((sum, h) => sum + (parseFloat(h.quantity) || 0), 0);
+    const avgQuantity = total > 0 ? totalQuantity / total : 0;
+    
+    const lastHarvest = data.length > 0 ? 
+        data.reduce((latest, h) => {
+            const date = new Date(h.harvest_date);
+            return date > latest ? date : latest;
+        }, new Date(data[0].harvest_date)) : null;
+    
+    document.getElementById('totalHarvests').textContent = total;
+    document.getElementById('totalQuantity').textContent = totalQuantity.toFixed(2);
+    document.getElementById('avgQuantity').textContent = avgQuantity.toFixed(2);
+    document.getElementById('lastHarvest').textContent = lastHarvest ? Utils.formatDate(lastHarvest) : '-';
+}
+
+// 筛选数据
+function filterData() {
+    const vegetableFilter = document.getElementById('vegetableFilter').value;
+    const startDate = document.getElementById('startDate').value;
+    const endDate = document.getElementById('endDate').value;
+    const searchTerm = document.getElementById('searchInput').value;
+    
+    let filteredData = [...allHarvests];
+    
+    if (vegetableFilter) {
+        filteredData = filteredData.filter(h => h.vegetable_id.toString() === vegetableFilter);
+    }
+    
+    if (startDate) {
+        filteredData = filteredData.filter(h => h.harvest_date >= startDate);
+    }
+    
+    if (endDate) {
+        filteredData = filteredData.filter(h => h.harvest_date <= endDate);
+    }
+    
+    if (searchTerm) {
+        filteredData = filteredData.filter(h => 
+            h.vegetable_name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            (h.quality_grade && h.quality_grade.toLowerCase().includes(searchTerm.toLowerCase())) ||
+            (h.notes && h.notes.toLowerCase().includes(searchTerm.toLowerCase()))
+        );
+    }
+    
+    harvestsTable.setData(filteredData);
+    updateHarvestChart(filteredData);
+}
+
+// 搜索采摘记录
+function searchHarvests() {
+    filterData();
+}
+
+// 更新采摘量图表
+function updateHarvestChart(data) {
+    if (data.length === 0) {
+        const ctx = document.getElementById('harvestChart');
+        if (ctx) {
+            ctx.parentElement.innerHTML = '<p class="text-muted text-center py-4">暂无数据可显示</p>';
+        }
+        return;
+    }
+    
+    // 按蔬菜分组统计
+    const vegetableGroups = {};
+    data.forEach(harvest => {
+        const name = harvest.vegetable_name;
+        if (!vegetableGroups[name]) {
+            vegetableGroups[name] = 0;
+        }
+        vegetableGroups[name] += parseFloat(harvest.quantity) || 0;
+    });
+    
+    const labels = Object.keys(vegetableGroups);
+    const quantities = Object.values(vegetableGroups);
+    
+    chartManager.createBarChart('harvestChart', {
+        labels: labels,
+        datasets: [{
+            label: '总采摘量(斤)',
+            data: quantities,
+            backgroundColor: 'rgba(75, 192, 192, 0.8)',
+            borderColor: 'rgba(75, 192, 192, 1)',
+            borderWidth: 1
+        }]
+    }, {
+        title: '蔬菜采摘量统计',
+        beginAtZero: true,
+        formatY: function(value) {
+            return `${value.toFixed(2)}斤`;
+        }
+    });
+}
+
+// 显示添加采摘记录模态框
+function showAddHarvestModal() {
+    const fields = [
+        {
+            name: 'planting_id',
+            label: '种植批次',
+            type: 'select',
+            required: true,
+            options: [] // 将在加载时填充
+        },
+        {
+            name: 'harvest_date',
+            label: '采摘日期',
+            type: 'date',
+            required: true
+        },
+        {
+            name: 'quantity',
+            label: '采摘数量',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            placeholder: '请输入采摘数量'
+        },
+        {
+            name: 'unit',
+            label: '单位',
+            type: 'text',
+            value: '斤'
+        },
+        {
+            name: 'quality_grade',
+            label: '质量等级',
+            type: 'select',
+            options: [
+                { value: '优等', text: '优等' },
+                { value: '良等', text: '良等' },
+                { value: '合格', text: '合格' },
+                { value: '不合格', text: '不合格' }
+            ]
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            placeholder: '请输入备注信息'
+        }
+    ];
+    
+    // 获取所有种植记录
+    api.get('/api/plantings').then(plantings => {
+        const options = plantings.map(p => ({
+            value: p.id,
+            text: `${p.vegetable_name} - ${p.planting_date}`
+        }));
+        
+        fields.find(f => f.name === 'planting_id').options = options;
+        
+        showFormModal('添加采摘记录', fields, async function(data) {
+            // 检查种植批次选择
+            if (!data.planting_id || data.planting_id === '') {
+                throw new Error('请选择种植批次');
+            }
+            
+            // 检查其他必填字段
+            const errors = Utils.validateRequired(data, ['harvest_date', 'quantity']);
+            if (errors.length > 0) {
+                throw new Error(errors.join(', '));
+            }
+            
+            // 确保planting_id是数字类型
+            data.planting_id = parseInt(data.planting_id);
+            
+            try {
+                const result = await api.post('/api/harvests', data);
+                showAlert(result.message || '采摘记录添加成功', 'success');
+                await loadHarvests();
+            } catch (error) {
+                throw new Error(error.message || '添加失败');
+            }
+        });
+    });
+}
+
+// 编辑采摘记录
+function editHarvest(harvest) {
+    const fields = [
+        {
+            name: 'planting_id',
+            label: '种植批次',
+            type: 'select',
+            required: true,
+            value: harvest.planting_id,
+            options: []
+        },
+        {
+            name: 'harvest_date',
+            label: '采摘日期',
+            type: 'date',
+            required: true,
+            value: harvest.harvest_date
+        },
+        {
+            name: 'quantity',
+            label: '采摘数量',
+            type: 'number',
+            step: '0.01',
+            required: true,
+            value: harvest.quantity
+        },
+        {
+            name: 'unit',
+            label: '单位',
+            type: 'text',
+            value: harvest.unit
+        },
+        {
+            name: 'quality_grade',
+            label: '质量等级',
+            type: 'select',
+            value: harvest.quality_grade,
+            options: [
+                { value: '优等', text: '优等' },
+                { value: '良等', text: '良等' },
+                { value: '合格', text: '合格' },
+                { value: '不合格', text: '不合格' }
+            ]
+        },
+        {
+            name: 'notes',
+            label: '备注',
+            type: 'textarea',
+            value: harvest.notes
+        }
+    ];
+    
+    api.get('/api/plantings').then(plantings => {
+        const options = plantings.map(p => ({
+            value: p.id,
+            text: `${p.vegetable_name} - ${p.planting_date}`
+        }));
+        
+        fields.find(f => f.name === 'planting_id').options = options;
+        
+        showFormModal('编辑采摘记录', fields, async function(data) {
+            // 检查种植批次选择
+            if (!data.planting_id || data.planting_id === '') {
+                throw new Error('请选择种植批次');
+            }
+            
+            // 检查其他必填字段
+            const errors = Utils.validateRequired(data, ['harvest_date', 'quantity']);
+            if (errors.length > 0) {
+                throw new Error(errors.join(', '));
+            }
+            
+            // 确保planting_id是数字类型
+            data.planting_id = parseInt(data.planting_id);
+            
+            try {
+                const result = await api.put(`/api/harvests/${harvest.id}`, data);
+                showAlert(result.message || '采摘记录更新成功', 'success');
+                await loadHarvests();
+            } catch (error) {
+                throw new Error(error.message || '更新失败');
+            }
+        });
+    });
+}
+
+// 删除采摘记录
+async function deleteHarvest(harvest) {
+    const confirmed = await showConfirm(
+        `确定要删除“${harvest.vegetable_name}”的采摘记录吗？删除后无法恢复。`,
+        '删除确认'
+    );
+    
+    if (confirmed) {
+        try {
+            const result = await api.delete(`/api/harvests/${harvest.id}`);
+            showAlert(result.message || '采摘记录删除成功', 'success');
+            await loadHarvests();
+        } catch (error) {
+            showAlert(error.message || '删除失败', 'danger');
+        }
+    }
+}
+</script>
+{% endblock %}
