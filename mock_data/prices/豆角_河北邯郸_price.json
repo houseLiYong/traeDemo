@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:46",
+  "product_code": "5dou_jiao",
+  "product_name": "豆角",
+  "region": {
+    "province": "河北",
+    "city": "邯郸"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "2.32",
+      "orderNo": "zd47s35l3jjb5dv68j",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "7"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "2.32",
+      "sample_count": "7",
+      "order_no": "zd47s35l3jjb5dv68j"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:47:34",
+  "product_code": "5zhe_er_gen",
+  "product_name": "折耳根",
+  "region": {
+    "province": "贵州",
+    "city": "贵阳"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": null,
+      "avg": null,
+      "orderNo": "nvjkadt8s44nb0mfgx",
+      "remark": "未发现计算样本！",
+      "ret_code": "-1",
+      "sample": null
+    },
+    "price_info": {
+      "unit": null,
+      "avg_price": null,
+      "sample_count": null,
+      "order_no": "nvjkadt8s44nb0mfgx"
+    }
+  }
+}

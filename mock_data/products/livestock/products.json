@@ -1,0 +1,1468 @@
+{
+  "category": "畜产",
+  "category_code": "1",
+  "description": "畜产类农产品",
+  "total_products": 243,
+  "last_updated": "2026-01-04 19:37:58",
+  "data_source": "农产品行情API",
+  "products": [
+    {
+      "code": "1nei_san_yuan_sheng_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "内三元生猪"
+    },
+    {
+      "code": "1wai_san_yuan_sheng_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "外三元生猪"
+    },
+    {
+      "code": "1nei_san_yuan_zi_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "内三元仔猪"
+    },
+    {
+      "code": "1wai_san_yuan_zi_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "外三元仔猪"
+    },
+    {
+      "code": "1nei_san_yuan_mu_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "内三元母猪"
+    },
+    {
+      "code": "1wai_san_yuan_mu_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "外三元母猪"
+    },
+    {
+      "code": "1zhu_rou_bai_tiao_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肉白条猪"
+    },
+    {
+      "code": "1niu_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛肉"
+    },
+    {
+      "code": "1yang_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊肉"
+    },
+    {
+      "code": "1lu_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "驴肉"
+    },
+    {
+      "code": "1bai_tiao_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白条鸡"
+    },
+    {
+      "code": "1huo_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "活鸡"
+    },
+    {
+      "code": "1ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡蛋"
+    },
+    {
+      "code": "1ya_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭蛋"
+    },
+    {
+      "code": "1mao_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "毛猪"
+    },
+    {
+      "code": "1zi_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "仔猪"
+    },
+    {
+      "code": "1fei_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肥猪"
+    },
+    {
+      "code": "1wu_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "乌鸡"
+    },
+    {
+      "code": "1chai_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "柴鸡"
+    },
+    {
+      "code": "1huo_ya",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "活鸭"
+    },
+    {
+      "code": "1hong_pi_ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "红皮鸡蛋"
+    },
+    {
+      "code": "1bai_pi_ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白皮鸡蛋"
+    },
+    {
+      "code": "1huo_tu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "活兔"
+    },
+    {
+      "code": "1shan_yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "山羊"
+    },
+    {
+      "code": "1shan_jie_yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "山羯羊"
+    },
+    {
+      "code": "1shan_mu_yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "山母羊"
+    },
+    {
+      "code": "1zhu_jing_bei_ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪颈背肌肉"
+    },
+    {
+      "code": "1zhu_qian_tui_ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪前腿肌肉"
+    },
+    {
+      "code": "1zhu_da_pai_ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪大排肌肉"
+    },
+    {
+      "code": "1zhu_hou_tui_ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪后腿肌肉"
+    },
+    {
+      "code": "1fei_biao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肥膘"
+    },
+    {
+      "code": "1ya_miao_zhi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭苗只"
+    },
+    {
+      "code": "1ji_miao_zhi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡苗只"
+    },
+    {
+      "code": "1huang_niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "黄牛"
+    },
+    {
+      "code": "1shui_niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "水牛"
+    },
+    {
+      "code": "1yu_fei_niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "育肥牛"
+    },
+    {
+      "code": "1mian_yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "绵羊"
+    },
+    {
+      "code": "1zhu_xin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪心"
+    },
+    {
+      "code": "1zhu_gan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肝"
+    },
+    {
+      "code": "1zhu_du",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肚"
+    },
+    {
+      "code": "1zhu_fei",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肺"
+    },
+    {
+      "code": "1zhu_shen",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肾"
+    },
+    {
+      "code": "1zhu_da_chang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪大肠"
+    },
+    {
+      "code": "1zhu_xiao_chang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪小肠"
+    },
+    {
+      "code": "1zhu_pi_zhang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪皮张"
+    },
+    {
+      "code": "1rou_ji_miao_zhi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肉鸡苗只"
+    },
+    {
+      "code": "1san_huang_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "三黄鸡"
+    },
+    {
+      "code": "1lao_mu_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "老母鸡"
+    },
+    {
+      "code": "1luo_zi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "骡子"
+    },
+    {
+      "code": "1geng_luo",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "耕骡"
+    },
+    {
+      "code": "1yi_ma",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "役马"
+    },
+    {
+      "code": "1rou_ma",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肉马"
+    },
+    {
+      "code": "1geng_ma",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "耕马"
+    },
+    {
+      "code": "1huo_lu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "活驴"
+    },
+    {
+      "code": "1geng_lu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "耕驴"
+    },
+    {
+      "code": "1lu_pi_zhang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "驴皮张"
+    },
+    {
+      "code": "1lu_ban_chang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "驴板肠"
+    },
+    {
+      "code": "1rou_niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肉牛"
+    },
+    {
+      "code": "1rou_yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肉羊"
+    },
+    {
+      "code": "1huang_hua_gong_ji_zhi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "黄花公鸡只"
+    },
+    {
+      "code": "1zhu_pi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪皮"
+    },
+    {
+      "code": "1huo_e",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "活鹅"
+    },
+    {
+      "code": "1ma_hua_gong_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "麻花公鸡"
+    },
+    {
+      "code": "1she",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蛇"
+    },
+    {
+      "code": "1ji_chu_mu_niu_5_0_0_jin_zuo_you",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "基础母牛500斤左右"
+    },
+    {
+      "code": "1huang_hua_mu_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "黄花母鸡"
+    },
+    {
+      "code": "1san_huang_gong_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "三黄公鸡"
+    },
+    {
+      "code": "1can",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蚕"
+    },
+    {
+      "code": "1tu_yuan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "土元"
+    },
+    {
+      "code": "1zhang_lang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蟑螂"
+    },
+    {
+      "code": "1tang_lang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "螳螂"
+    },
+    {
+      "code": "1xie_zi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蝎子"
+    },
+    {
+      "code": "1wu_gong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蜈蚣"
+    },
+    {
+      "code": "1huang_fen_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "黄粉虫"
+    },
+    {
+      "code": "1shui_zhi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "水蛭"
+    },
+    {
+      "code": "1qiu_yin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蚯蚓"
+    },
+    {
+      "code": "1mi_feng",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蜜蜂"
+    },
+    {
+      "code": "1da_mai_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "大麦虫"
+    },
+    {
+      "code": "1shi_ke_lang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "屎壳郎"
+    },
+    {
+      "code": "1jin_chan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "金蝉"
+    },
+    {
+      "code": "1ying_qu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蝇蛆"
+    },
+    {
+      "code": "1hei_shui_meng",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "黑水虻"
+    },
+    {
+      "code": "1hong_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "红虫"
+    },
+    {
+      "code": "1xi_shuai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蟋蟀"
+    },
+    {
+      "code": "1dou_mi_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "斗米虫"
+    },
+    {
+      "code": "1huang_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蝗虫"
+    },
+    {
+      "code": "1he_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "禾虫"
+    },
+    {
+      "code": "1lou_gu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蝼蛄"
+    },
+    {
+      "code": "1mao_mao_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "毛毛虫"
+    },
+    {
+      "code": "1shi_yong_chong_lei",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "食用虫类"
+    },
+    {
+      "code": "1wo_niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蜗牛"
+    },
+    {
+      "code": "1hong_fen_chong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "红粉虫"
+    },
+    {
+      "code": "1jin_gui_zi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "金龟子"
+    },
+    {
+      "code": "1gui_hua_chan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "桂花蝉"
+    },
+    {
+      "code": "1an_chun_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹌鹑蛋"
+    },
+    {
+      "code": "1e_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹅蛋"
+    },
+    {
+      "code": "1ge_zi_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸽子蛋"
+    },
+    {
+      "code": "1pi_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "皮蛋"
+    },
+    {
+      "code": "1xian_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "咸蛋"
+    },
+    {
+      "code": "1ji_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡副产品"
+    },
+    {
+      "code": "1ya_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭副产品"
+    },
+    {
+      "code": "1e_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹅副产品"
+    },
+    {
+      "code": "1zhu_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪副产品"
+    },
+    {
+      "code": "1niu_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛副产品"
+    },
+    {
+      "code": "1yang_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊副产品"
+    },
+    {
+      "code": "1zhu_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肉"
+    },
+    {
+      "code": "1ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡肉"
+    },
+    {
+      "code": "1ya_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭肉"
+    },
+    {
+      "code": "1e_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹅肉"
+    },
+    {
+      "code": "1tu_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "兔肉"
+    },
+    {
+      "code": "1wa_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蛙肉"
+    },
+    {
+      "code": "1lu_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "驴副产品"
+    },
+    {
+      "code": "1ma_fu_chan_pin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "马副产品"
+    },
+    {
+      "code": "1ji_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡苗"
+    },
+    {
+      "code": "1ya_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭苗"
+    },
+    {
+      "code": "1e_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹅苗"
+    },
+    {
+      "code": "1zhu_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪苗"
+    },
+    {
+      "code": "1wu_gong_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蜈蚣苗"
+    },
+    {
+      "code": "1tu_yuan_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "土元苗"
+    },
+    {
+      "code": "1feng_yong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蜂蛹"
+    },
+    {
+      "code": "1can_yong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蚕蛹"
+    },
+    {
+      "code": "1chan_yong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蝉蛹"
+    },
+    {
+      "code": "1dou_chong_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "豆虫苗"
+    },
+    {
+      "code": "1an_chun_miao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹌鹑苗"
+    },
+    {
+      "code": "1ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡"
+    },
+    {
+      "code": "1ya",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭"
+    },
+    {
+      "code": "1e",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹅"
+    },
+    {
+      "code": "1ge_zi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸽子"
+    },
+    {
+      "code": "1an_chun",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鹌鹑"
+    },
+    {
+      "code": "1huo_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "火鸡"
+    },
+    {
+      "code": "1wu_gu_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "乌骨鸡"
+    },
+    {
+      "code": "1niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛"
+    },
+    {
+      "code": "1yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊"
+    },
+    {
+      "code": "1zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪"
+    },
+    {
+      "code": "1ma",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "马"
+    },
+    {
+      "code": "1gou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "狗"
+    },
+    {
+      "code": "1lu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "驴"
+    },
+    {
+      "code": "1luo",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "骡"
+    },
+    {
+      "code": "1tu_zi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "兔子"
+    },
+    {
+      "code": "1xiang_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "香猪"
+    },
+    {
+      "code": "1ya_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭腿"
+    },
+    {
+      "code": "1yang_ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "洋鸡蛋"
+    },
+    {
+      "code": "1ji_zhen",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡胗"
+    },
+    {
+      "code": "1ya_tou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭头"
+    },
+    {
+      "code": "1ji_tou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡头"
+    },
+    {
+      "code": "1ji_gan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡肝"
+    },
+    {
+      "code": "1ji_zhao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡爪"
+    },
+    {
+      "code": "1chi_zhong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "翅中"
+    },
+    {
+      "code": "1xian_ya_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "咸鸭蛋"
+    },
+    {
+      "code": "1chai_ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "柴鸡蛋"
+    },
+    {
+      "code": "1ji_xiong",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡胸"
+    },
+    {
+      "code": "1ji_xin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡心"
+    },
+    {
+      "code": "1chi_gen",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "翅根"
+    },
+    {
+      "code": "1ji_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡腿"
+    },
+    {
+      "code": "1bai_tiao_ya",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白条鸭"
+    },
+    {
+      "code": "1ya_zhen",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸭胗"
+    },
+    {
+      "code": "1lu_ke_ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "绿壳鸡蛋"
+    },
+    {
+      "code": "1su_bei_cao_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "苏北草鸡"
+    },
+    {
+      "code": "1hong_tou_ya",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "红头鸭"
+    },
+    {
+      "code": "1ji_dan_pao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡蛋泡"
+    },
+    {
+      "code": "1bai_tiao_ji_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白条鸡（生）"
+    },
+    {
+      "code": "1ji_bo_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡脖（生）"
+    },
+    {
+      "code": "1ji_chi_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡翅（生）"
+    },
+    {
+      "code": "1ji_da_tui_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡大腿（生）"
+    },
+    {
+      "code": "1ji_gan_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡肝（生）"
+    },
+    {
+      "code": "1ji_rou_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡肉（生）"
+    },
+    {
+      "code": "1ji_tou_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡头（生）"
+    },
+    {
+      "code": "1ji_xin_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡心（生）"
+    },
+    {
+      "code": "1ji_zhen_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡胗（生）"
+    },
+    {
+      "code": "1ji_zhao_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡爪（生）"
+    },
+    {
+      "code": "1ji_bo",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "鸡脖"
+    },
+    {
+      "code": "1he_bei_cao_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "河北草鸡"
+    },
+    {
+      "code": "1luo_shi_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "罗氏鸡"
+    },
+    {
+      "code": "1gong_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "公鸡"
+    },
+    {
+      "code": "1tong_zi_ji",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "童子鸡"
+    },
+    {
+      "code": "1cao_ji_dan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "草鸡蛋"
+    },
+    {
+      "code": "1bai_tiao_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白条肉"
+    },
+    {
+      "code": "1niu_hou_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛后腿"
+    },
+    {
+      "code": "1zhu_nao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪脑"
+    },
+    {
+      "code": "1niu_xin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛心"
+    },
+    {
+      "code": "1zhu_ti",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪蹄"
+    },
+    {
+      "code": "1jing_shou_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "精瘦肉"
+    },
+    {
+      "code": "1niu_du",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛肚"
+    },
+    {
+      "code": "1niu_nan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛腩"
+    },
+    {
+      "code": "1bai_tiao_zhu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白条猪"
+    },
+    {
+      "code": "1fei_niu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肥牛"
+    },
+    {
+      "code": "1zhu_er_duo",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪耳朵"
+    },
+    {
+      "code": "1zhu_wei",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪尾"
+    },
+    {
+      "code": "1wu_hua_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "五花肉"
+    },
+    {
+      "code": "1zhu_le_pai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肋排"
+    },
+    {
+      "code": "1niu_qian_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛前腿"
+    },
+    {
+      "code": "1bai_tiao_yang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "白条羊"
+    },
+    {
+      "code": "1niu_bai_ye",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛百叶"
+    },
+    {
+      "code": "1li_ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "里脊肉"
+    },
+    {
+      "code": "1yang_hou_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊后腿"
+    },
+    {
+      "code": "1yang_qian_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊前腿"
+    },
+    {
+      "code": "1zhu_hou_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪后腿"
+    },
+    {
+      "code": "1zhu_qian_tui",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪前腿"
+    },
+    {
+      "code": "1yang_gu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊骨"
+    },
+    {
+      "code": "1yang_pai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊排"
+    },
+    {
+      "code": "1zhu_tou_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪头肉"
+    },
+    {
+      "code": "1zhu_rou_（_wu_hua_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肉（五花）"
+    },
+    {
+      "code": "1zhu_rou_(_bai_tiao_zhu_)",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肉(白条猪)"
+    },
+    {
+      "code": "1hou_zhou_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "后肘（生）"
+    },
+    {
+      "code": "1li_ji_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "里脊（生）"
+    },
+    {
+      "code": "1niu_chang_、_yang_chang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛肠、羊肠"
+    },
+    {
+      "code": "1niu_kou_tiao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛口条"
+    },
+    {
+      "code": "1qian_zhou_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "前肘（生）"
+    },
+    {
+      "code": "1yang_bai_ye",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊百叶"
+    },
+    {
+      "code": "1yang_rou_pian",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊肉片"
+    },
+    {
+      "code": "1yang_tou_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊头肉"
+    },
+    {
+      "code": "1yang_za",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊杂"
+    },
+    {
+      "code": "1zhu_rou_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪肉（生）"
+    },
+    {
+      "code": "1zhu_ti_（_sheng_）",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪蹄（生）"
+    },
+    {
+      "code": "1qu_pi_qian_bang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "去皮前膀"
+    },
+    {
+      "code": "1qu_pi_hou_bang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "去皮后膀"
+    },
+    {
+      "code": "1you_pi_qian_bang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "有皮前膀"
+    },
+    {
+      "code": "1gu_zhu_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "股柱肉"
+    },
+    {
+      "code": "1you_pi_hou_bang",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "有皮后膀"
+    },
+    {
+      "code": "1sheng_zhu_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "生猪肉"
+    },
+    {
+      "code": "1niu_gan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛肝"
+    },
+    {
+      "code": "1ji_li_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "脊里肉"
+    },
+    {
+      "code": "1tong_shui_gu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "通水骨"
+    },
+    {
+      "code": "1zhu_kou_tiao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "猪口条"
+    },
+    {
+      "code": "1hu_die_gu",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "蝴蝶骨"
+    },
+    {
+      "code": "1da_pai_li_ji_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "大排里脊肉"
+    },
+    {
+      "code": "1yang_fei",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊肺"
+    },
+    {
+      "code": "1da_pai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "大排"
+    },
+    {
+      "code": "1rou_si",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肉丝"
+    },
+    {
+      "code": "1tui_xin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "腿心"
+    },
+    {
+      "code": "1you_pi_jia_xin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "有皮夹心"
+    },
+    {
+      "code": "1yao_jian",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "腰尖"
+    },
+    {
+      "code": "1le_pai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肋排"
+    },
+    {
+      "code": "1shan_pai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "扇排"
+    },
+    {
+      "code": "1niu_ban_jin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛板筋"
+    },
+    {
+      "code": "1niu_ti_jin",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "牛蹄筋"
+    },
+    {
+      "code": "1cao_pai",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "草排"
+    },
+    {
+      "code": "1rou_pian",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肉片"
+    },
+    {
+      "code": "1chun_jing_rou",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "纯精肉"
+    },
+    {
+      "code": "1tui_xin_rou_mi",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "腿心肉糜"
+    },
+    {
+      "code": "1yang_gan",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊肝"
+    },
+    {
+      "code": "1yang_du",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "羊肚"
+    },
+    {
+      "code": "1le_tiao",
+      "genus_code": "1",
+      "genus": "畜产",
+      "name": "肋条"
+    }
+  ]
+}

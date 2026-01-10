@@ -1,0 +1,31 @@
+{
+  "fetch_time": "2026-01-04 20:25:08",
+  "product_name": "香菜",
+  "province": "安徽",
+  "city": "合肥",
+  "region_code": "east_china",
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "orderNo": "smmab96siz6yad5r7o",
+      "remark": "",
+      "list": [
+        {
+          "date": "2024-01-24",
+          "unit": "斤",
+          "address": "安徽省合肥市屯溪路49号",
+          "money": 3.12
+        },
+        {
+          "date": "2020-11-07",
+          "unit": "斤",
+          "address": "安徽合肥周谷堆农产品批发市场",
+          "money": 5.0
+        }
+      ],
+      "ret_code": "0"
+    }
+  }
+}

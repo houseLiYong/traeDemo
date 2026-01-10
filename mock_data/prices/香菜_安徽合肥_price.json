@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:50",
+  "product_code": "5xiang_cai",
+  "product_name": "香菜",
+  "region": {
+    "province": "安徽",
+    "city": "合肥"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "4.06",
+      "orderNo": "8r4046c6rjy02m2vce",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "2"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "4.06",
+      "sample_count": "2",
+      "order_no": "8r4046c6rjy02m2vce"
+    }
+  }
+}

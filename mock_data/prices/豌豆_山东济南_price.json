@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:47:28",
+  "product_code": "5wan_dou",
+  "product_name": "豌豆",
+  "region": {
+    "province": "山东",
+    "city": "济南"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": null,
+      "avg": null,
+      "orderNo": "j3qyci63jwcdf8eqb5",
+      "remark": "没有找到相关价格！",
+      "ret_code": "-1",
+      "sample": null
+    },
+    "price_info": {
+      "unit": null,
+      "avg_price": null,
+      "sample_count": null,
+      "order_no": "j3qyci63jwcdf8eqb5"
+    }
+  }
+}

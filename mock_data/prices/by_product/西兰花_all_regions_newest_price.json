@@ -1,0 +1,30 @@
+{
+  "product_name": "西兰花",
+  "last_updated": "2026-01-04 20:24:54",
+  "regions": [
+    {
+      "province": "山东",
+      "city": "济南",
+      "region_code": "north_china",
+      "fetch_time": "2026-01-04 20:24:54",
+      "api_response": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "orderNo": "ximvu1qp9kk3yt24mz",
+          "remark": "",
+          "list": [
+            {
+              "date": "2024-01-24",
+              "unit": "斤",
+              "address": "山东济南章丘",
+              "money": 2.0
+            }
+          ],
+          "ret_code": "0"
+        }
+      }
+    }
+  ]
+}

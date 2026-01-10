@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:47:32",
+  "product_code": "5hong_suan_5_._0_gong_fen",
+  "product_name": "红蒜5.0公分",
+  "region": {
+    "province": "江苏",
+    "city": "徐州"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": null,
+      "avg": null,
+      "orderNo": "bfi3yhfvffqchy0c22",
+      "remark": "没有找到相关价格！",
+      "ret_code": "-1",
+      "sample": null
+    },
+    "price_info": {
+      "unit": null,
+      "avg_price": null,
+      "sample_count": null,
+      "order_no": "bfi3yhfvffqchy0c22"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "fetch_time": "2026-01-04 20:25:10",
+  "product_name": "苹果",
+  "province": "山东",
+  "city": "烟台",
+  "region_code": "north_china",
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "orderNo": "v3uxauzozy49ts7sjq",
+      "remark": "没有找到：2ping_guo",
+      "list": null,
+      "ret_code": "-1"
+    }
+  }
+}

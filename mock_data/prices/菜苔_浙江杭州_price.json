@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:47:30",
+  "product_code": "5cai_tai",
+  "product_name": "菜苔",
+  "region": {
+    "province": "浙江",
+    "city": "杭州"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": null,
+      "avg": null,
+      "orderNo": "zoox93xbmgov15oi8f",
+      "remark": "没有找到相关价格！",
+      "ret_code": "-1",
+      "sample": null
+    },
+    "price_info": {
+      "unit": null,
+      "avg_price": null,
+      "sample_count": null,
+      "order_no": "zoox93xbmgov15oi8f"
+    }
+  }
+}

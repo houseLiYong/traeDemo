@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:45",
+  "product_code": "5qie_zi",
+  "product_name": "茄子",
+  "region": {
+    "province": "山东",
+    "city": "潍坊"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "0.95",
+      "orderNo": "42vi3w1s9c1tniamyh",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "2"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "0.95",
+      "sample_count": "2",
+      "order_no": "42vi3w1s9c1tniamyh"
+    }
+  }
+}

@@ -1,0 +1,1666 @@
+{
+  "category": "果品",
+  "category_code": "4",
+  "description": "果品类农产品",
+  "total_products": 276,
+  "last_updated": "2026-01-04 19:37:58",
+  "data_source": "农产品行情API",
+  "products": [
+    {
+      "code": "4guo_guang_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "国光苹果"
+    },
+    {
+      "code": "4fu_shi_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "富士苹果"
+    },
+    {
+      "code": "4mi_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蜜桔"
+    },
+    {
+      "code": "4tian_cheng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "甜橙"
+    },
+    {
+      "code": "4ya_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "鸭梨"
+    },
+    {
+      "code": "4xiang_jiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "香蕉"
+    },
+    {
+      "code": "4bo_luo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "菠萝"
+    },
+    {
+      "code": "4xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "西瓜"
+    },
+    {
+      "code": "4ha_mi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "哈密瓜"
+    },
+    {
+      "code": "4hong_xing_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红星苹果"
+    },
+    {
+      "code": "4qin_guan_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "秦冠苹果"
+    },
+    {
+      "code": "4huang_xiang_jiao_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄香蕉苹果"
+    },
+    {
+      "code": "4huang_yuan_shuai_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄元帅苹果"
+    },
+    {
+      "code": "4chang_shan_hu_you",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "常山胡柚"
+    },
+    {
+      "code": "4ping_guo_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "苹果梨"
+    },
+    {
+      "code": "4xue_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "雪梨"
+    },
+    {
+      "code": "4hong_xiao_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红肖梨"
+    },
+    {
+      "code": "4bai_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "白梨"
+    },
+    {
+      "code": "4su_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "酥梨"
+    },
+    {
+      "code": "4xiang_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "香梨"
+    },
+    {
+      "code": "4yang_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "杨梅"
+    },
+    {
+      "code": "4feng_shui_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "丰水梨"
+    },
+    {
+      "code": "4ju_feng_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "巨峰葡萄"
+    },
+    {
+      "code": "4long_yan_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙眼葡萄"
+    },
+    {
+      "code": "4mei_gui_xiang_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "玫瑰香葡萄"
+    },
+    {
+      "code": "4ma_nai_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "马奶葡萄"
+    },
+    {
+      "code": "4xiang_ya_mang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "象牙芒"
+    },
+    {
+      "code": "4qi_cheng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "脐橙"
+    },
+    {
+      "code": "4lu_gan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芦柑"
+    },
+    {
+      "code": "4yi_li_sha_bai_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "伊丽沙白瓜"
+    },
+    {
+      "code": "4hua_lan_shi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "华兰氏瓜"
+    },
+    {
+      "code": "4xiang_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "香瓜"
+    },
+    {
+      "code": "4cao_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "草莓"
+    },
+    {
+      "code": "4ying_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "樱桃"
+    },
+    {
+      "code": "4shan_cha",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "山楂"
+    },
+    {
+      "code": "4he_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "核桃"
+    },
+    {
+      "code": "4ban_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "板栗"
+    },
+    {
+      "code": "4hong_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红枣"
+    },
+    {
+      "code": "4ye_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "椰子"
+    },
+    {
+      "code": "4shi_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "柿子"
+    },
+    {
+      "code": "4li_zhi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝"
+    },
+    {
+      "code": "4you",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "柚"
+    },
+    {
+      "code": "4mi_hou_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "猕猴桃"
+    },
+    {
+      "code": "4tao_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "桃子"
+    },
+    {
+      "code": "4pan_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蟠桃"
+    },
+    {
+      "code": "4you_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "油桃"
+    },
+    {
+      "code": "4xing_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "杏子"
+    },
+    {
+      "code": "4li_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "李子"
+    },
+    {
+      "code": "4gan_zhe",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "甘蔗"
+    },
+    {
+      "code": "4long_yan_gui_yuan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙眼桂圆"
+    },
+    {
+      "code": "4mang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果"
+    },
+    {
+      "code": "4shi_liu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "石榴"
+    },
+    {
+      "code": "4shi_liu_da_zi_shi_liu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "石榴大籽石榴"
+    },
+    {
+      "code": "4she_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蛇果"
+    },
+    {
+      "code": "4qing_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青苹果"
+    },
+    {
+      "code": "4qing_ti_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青提子"
+    },
+    {
+      "code": "4hong_ti_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红提子"
+    },
+    {
+      "code": "4ning_meng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "柠檬"
+    },
+    {
+      "code": "4hong_mao_dan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红毛丹"
+    },
+    {
+      "code": "4yang_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "杨桃"
+    },
+    {
+      "code": "4ren_can_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "人参果"
+    },
+    {
+      "code": "4bu_lang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "布朗"
+    },
+    {
+      "code": "4shan_zhu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "山竹"
+    },
+    {
+      "code": "4mang_guo_xiang_ya_2_2_hao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果象芽22号"
+    },
+    {
+      "code": "4pi_pa",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "枇杷"
+    },
+    {
+      "code": "4sha_tian_you",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "沙田柚"
+    },
+    {
+      "code": "4mang_guo_hong_xiang_ya_9_hao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果红象芽9号"
+    },
+    {
+      "code": "4xian_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "鲜枣"
+    },
+    {
+      "code": "4dong_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "冬枣"
+    },
+    {
+      "code": "4gan_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "干枣"
+    },
+    {
+      "code": "4hong_xiang_jiao_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红香蕉苹果"
+    },
+    {
+      "code": "4huang_jin_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄金瓜"
+    },
+    {
+      "code": "4wang_wen_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "网纹瓜"
+    },
+    {
+      "code": "4zao_chun_hong_yu_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "早春红玉瓜"
+    },
+    {
+      "code": "4xue_lian_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "雪莲果"
+    },
+    {
+      "code": "4pu_tao_gan_te_ji",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "葡萄干特级"
+    },
+    {
+      "code": "4pu_tao_gan_tong_huo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "葡萄干通货"
+    },
+    {
+      "code": "4te_xiao_feng_xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "特小凤西瓜"
+    },
+    {
+      "code": "4qi_lin_xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "麒麟西瓜"
+    },
+    {
+      "code": "4jing_xin_xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "京欣西瓜"
+    },
+    {
+      "code": "4hei_mei_ren_xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黑美人西瓜"
+    },
+    {
+      "code": "4ga_la_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "嘎拉苹果"
+    },
+    {
+      "code": "4bai_tang_guan_tian_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "白糖罐甜瓜"
+    },
+    {
+      "code": "4tian_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "甜瓜"
+    },
+    {
+      "code": "4li_zhi_fei_zi_xiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝妃子笑"
+    },
+    {
+      "code": "4mang_guo_jin_huang_mang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果金煌芒"
+    },
+    {
+      "code": "4sha_tang_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "砂糖橘"
+    },
+    {
+      "code": "4nian_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "年桔"
+    },
+    {
+      "code": "4pu_tao_gan_yi_ji",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "葡萄干一级"
+    },
+    {
+      "code": "4pu_tao_gan_er_ji",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "葡萄干二级"
+    },
+    {
+      "code": "4ga_shi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "伽师瓜"
+    },
+    {
+      "code": "4li_zhi_hei_ye",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝黑叶"
+    },
+    {
+      "code": "4li_zhi_bai_la",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝白腊"
+    },
+    {
+      "code": "4li_zhi_gui_wei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝桂味"
+    },
+    {
+      "code": "4qiao_na_jin_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "乔纳金苹果"
+    },
+    {
+      "code": "4guang_gan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "广柑"
+    },
+    {
+      "code": "4jin_si_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "金丝枣"
+    },
+    {
+      "code": "4bai_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "白桃"
+    },
+    {
+      "code": "4mang_guo_hong_xiang_ya_9_hao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果红象牙9号"
+    },
+    {
+      "code": "4mang_guo_nong_yuan_3_hao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果农院3号"
+    },
+    {
+      "code": "4mang_guo_tai_nong_yi_hao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果台农一号"
+    },
+    {
+      "code": "4long_yan_chu_liang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙眼储良"
+    },
+    {
+      "code": "4long_yan_shi_xia",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙眼石硖"
+    },
+    {
+      "code": "4huang_he_mi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄河蜜"
+    },
+    {
+      "code": "4ling_jiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "菱角"
+    },
+    {
+      "code": "4lu_ma_nai_pu_tao_gan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "绿马奶葡萄干"
+    },
+    {
+      "code": "4hong_ma_nai_pu_tao_gan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红马奶葡萄干"
+    },
+    {
+      "code": "4mang_guo_nong_yuan_5_hao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果农院5号"
+    },
+    {
+      "code": "4jin_long_mang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "金龙芒"
+    },
+    {
+      "code": "4da_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "大枣"
+    },
+    {
+      "code": "4qing_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青枣"
+    },
+    {
+      "code": "4ling_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "菱枣"
+    },
+    {
+      "code": "4mu_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "木瓜"
+    },
+    {
+      "code": "4pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "葡萄"
+    },
+    {
+      "code": "4xiang_shui_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "香水梨"
+    },
+    {
+      "code": "4hai_tang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "海棠果"
+    },
+    {
+      "code": "4hua_gai_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "花盖梨"
+    },
+    {
+      "code": "4long_yan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙眼"
+    },
+    {
+      "code": "4huo_long_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "火龙果"
+    },
+    {
+      "code": "4liu_lian",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "榴莲"
+    },
+    {
+      "code": "4lian_wu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "莲雾"
+    },
+    {
+      "code": "4bo_luo_mi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "菠萝蜜"
+    },
+    {
+      "code": "4niu_you_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "牛油果"
+    },
+    {
+      "code": "4gan_lan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "橄榄"
+    },
+    {
+      "code": "4dan_huang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蛋黄果"
+    },
+    {
+      "code": "4yu_gan_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "余甘果"
+    },
+    {
+      "code": "4ren_xin_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "人心果"
+    },
+    {
+      "code": "4nuo_li_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "诺丽果"
+    },
+    {
+      "code": "4liu_lian_mi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "榴莲蜜"
+    },
+    {
+      "code": "4xiang_ru_mi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "香如蜜"
+    },
+    {
+      "code": "4fan_shi_liu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "番石榴"
+    },
+    {
+      "code": "4mu_bie_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "木鳖果"
+    },
+    {
+      "code": "4long_gong_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙功果"
+    },
+    {
+      "code": "4ma_mi_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "妈咪果"
+    },
+    {
+      "code": "4gan_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "柑桔"
+    },
+    {
+      "code": "4jin_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "金桔"
+    },
+    {
+      "code": "4cheng_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "橙子"
+    },
+    {
+      "code": "4you_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "柚子"
+    },
+    {
+      "code": "4shu_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "树莓"
+    },
+    {
+      "code": "4sheng_nu_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "圣女果"
+    },
+    {
+      "code": "4sang_shen",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "桑葚"
+    },
+    {
+      "code": "4lan_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蓝莓"
+    },
+    {
+      "code": "4bai_xiang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "百香果"
+    },
+    {
+      "code": "4hei_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黑莓"
+    },
+    {
+      "code": "4shu_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "树葡萄"
+    },
+    {
+      "code": "4lan_dian_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蓝靛果"
+    },
+    {
+      "code": "4suan_jiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "酸角"
+    },
+    {
+      "code": "4sha_ji_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "沙棘果"
+    },
+    {
+      "code": "4gu_niang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "姑娘果"
+    },
+    {
+      "code": "4cha_pa_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "杈杷果"
+    },
+    {
+      "code": "4wu_hua_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "无花果"
+    },
+    {
+      "code": "4niu_nai_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "牛奶果"
+    },
+    {
+      "code": "4hei_jia_lun",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黑加仑"
+    },
+    {
+      "code": "4qi_ta_jiang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "其它浆果"
+    },
+    {
+      "code": "4tao_jin_niang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "桃金娘"
+    },
+    {
+      "code": "4deng_long_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "灯笼果"
+    },
+    {
+      "code": "4ba_yue_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "八月瓜"
+    },
+    {
+      "code": "4huo_can_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "火参果"
+    },
+    {
+      "code": "4jiu_yue_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "九月瓜"
+    },
+    {
+      "code": "4di_shao_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "地稍瓜"
+    },
+    {
+      "code": "4da_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "打瓜"
+    },
+    {
+      "code": "4qi_ta_gua_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "其它瓜果"
+    },
+    {
+      "code": "4ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "苹果"
+    },
+    {
+      "code": "4li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "梨"
+    },
+    {
+      "code": "4sha_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "沙果"
+    },
+    {
+      "code": "4xing",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "杏"
+    },
+    {
+      "code": "4qing_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青梅"
+    },
+    {
+      "code": "4mi_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蜜桃"
+    },
+    {
+      "code": "4mao_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "毛桃"
+    },
+    {
+      "code": "4huang_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄桃"
+    },
+    {
+      "code": "4huang_pi_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄皮果"
+    },
+    {
+      "code": "4shi_jia_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "释迦果"
+    },
+    {
+      "code": "4hei_lao_hu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黑老虎"
+    },
+    {
+      "code": "4luo_han_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "罗汉果"
+    },
+    {
+      "code": "4guai_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "拐枣"
+    },
+    {
+      "code": "4gou_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "构桃"
+    },
+    {
+      "code": "4xi_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "西梅"
+    },
+    {
+      "code": "4jin_ci_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "金刺梨"
+    },
+    {
+      "code": "4wu_mei",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "乌梅"
+    },
+    {
+      "code": "4gai_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "钙果"
+    },
+    {
+      "code": "4shan_huang_pi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "山黄皮"
+    },
+    {
+      "code": "4ju_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "桔子"
+    },
+    {
+      "code": "4hua_niu_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "花牛苹果"
+    },
+    {
+      "code": "4fu_shi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "富士"
+    },
+    {
+      "code": "4gui_yuan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "桂圆"
+    },
+    {
+      "code": "4hong_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红果"
+    },
+    {
+      "code": "4tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "桃"
+    },
+    {
+      "code": "4shan_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "碭山梨"
+    },
+    {
+      "code": "4qing_ti",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青提"
+    },
+    {
+      "code": "4te_xiao_feng_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "特小凤瓜"
+    },
+    {
+      "code": "4ti_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "提子"
+    },
+    {
+      "code": "4hong_ti",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红提"
+    },
+    {
+      "code": "4xi_you",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "西柚"
+    },
+    {
+      "code": "4jin_shuai_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "金帅苹果"
+    },
+    {
+      "code": "4hong_bu_lin",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红布林"
+    },
+    {
+      "code": "4hong_fu_shi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红富士"
+    },
+    {
+      "code": "4che_li_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "车厘子"
+    },
+    {
+      "code": "4ru_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "乳瓜"
+    },
+    {
+      "code": "4mi_jiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "米蕉"
+    },
+    {
+      "code": "4yi_li_sha_bai",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "伊丽莎白"
+    },
+    {
+      "code": "4ying_tao_shi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "樱桃柿"
+    },
+    {
+      "code": "4mao_dan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "毛旦"
+    },
+    {
+      "code": "4hei_bu_lin",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黑布林"
+    },
+    {
+      "code": "4feng_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "凤梨"
+    },
+    {
+      "code": "4da_ying_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "大樱桃"
+    },
+    {
+      "code": "4bai_ye_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "白椰子"
+    },
+    {
+      "code": "4shi_jia",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "释迦"
+    },
+    {
+      "code": "4bing_tang_cheng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "冰糖橙"
+    },
+    {
+      "code": "4lu_cheng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "绿橙"
+    },
+    {
+      "code": "4hong_xiang_su",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红香酥"
+    },
+    {
+      "code": "4guo_chan_hong_ti",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "国产红提"
+    },
+    {
+      "code": "4da_li_he_mi_hou_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "大礼盒猕猴桃"
+    },
+    {
+      "code": "4jin_kou_che_li_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "进口车厘子"
+    },
+    {
+      "code": "4ku_er_le_xiang_li_（_te_ji_）",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "库尔勒香梨（特级）"
+    },
+    {
+      "code": "4li_he_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "礼盒苹果"
+    },
+    {
+      "code": "4mi_hou_tao_(_guo_chan_)",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "猕猴桃(国产)"
+    },
+    {
+      "code": "4sheng_nu_guo_（_qian_xi_）",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "圣女果（千禧）"
+    },
+    {
+      "code": "4yuan_se_gan_nan_cheng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "原色赣南橙"
+    },
+    {
+      "code": "4hai_nan_（_qian_xi_）_sheng_nu_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "海南（千禧）圣女果"
+    },
+    {
+      "code": "4bu_zhi_huo_ju_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "不知火桔子"
+    },
+    {
+      "code": "4hong_you_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红油桃"
+    },
+    {
+      "code": "4hong_rou_huo_long_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红肉火龙果"
+    },
+    {
+      "code": "4li_zhi_(_fei_zi_xiao_)",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝(妃子笑)"
+    },
+    {
+      "code": "4fei_zi_xiao_li_zhi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "妃子笑荔枝"
+    },
+    {
+      "code": "4li_zhi_(_bai_la_)",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝(白腊)"
+    },
+    {
+      "code": "4li_zhi_(_hei_ye_)",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "荔枝(黑叶)"
+    },
+    {
+      "code": "4jin_qi_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "金奇果"
+    },
+    {
+      "code": "4qing_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青梨"
+    },
+    {
+      "code": "4cui_guan_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "翠冠梨"
+    },
+    {
+      "code": "4shan_dong_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "山东桃"
+    },
+    {
+      "code": "4qing_pi_mang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青皮芒"
+    },
+    {
+      "code": "4meng_zi_ruan_zi_shi_liu",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蒙自软籽石榴"
+    },
+    {
+      "code": "4li_he_jing_pin_fu_shi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "礼盒精品富士"
+    },
+    {
+      "code": "4shou_ti_li_he_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "手提礼盒苹果"
+    },
+    {
+      "code": "4li_he_hong_rou_you_zi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "礼盒红肉柚子"
+    },
+    {
+      "code": "4gu_liang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "菇凉果"
+    },
+    {
+      "code": "4sha_tang_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "沙糖桔"
+    },
+    {
+      "code": "4hua_pi_xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "花皮西瓜"
+    },
+    {
+      "code": "4kai_te_mang_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "凯特芒果"
+    },
+    {
+      "code": "4mang_guo_(_jin_huang_mang_)",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "芒果(金煌芒)"
+    },
+    {
+      "code": "4gong_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "贡桔"
+    },
+    {
+      "code": "4qi_lin_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "麒麟瓜"
+    },
+    {
+      "code": "4shi_bing",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "柿饼"
+    },
+    {
+      "code": "4ma_nai_zi_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "玛奶子葡萄"
+    },
+    {
+      "code": "4ye_qing",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "椰青"
+    },
+    {
+      "code": "4jiang_xi_mi_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "江西蜜桔"
+    },
+    {
+      "code": "4hong_xin_mi_hou_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红心猕猴桃"
+    },
+    {
+      "code": "4te_ji_dong_zao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "特级冬枣"
+    },
+    {
+      "code": "4tai_guo_long_yan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "泰国龙眼"
+    },
+    {
+      "code": "4hong_fu_shi_ping_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红富士苹果"
+    },
+    {
+      "code": "4jin_kou_hong_ti",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "进口红提"
+    },
+    {
+      "code": "4dang_shan_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "砀山梨"
+    },
+    {
+      "code": "4qing_gan_lan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "青橄榄"
+    },
+    {
+      "code": "4huang_guan_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "皇冠梨"
+    },
+    {
+      "code": "4gong_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "贡梨"
+    },
+    {
+      "code": "4shui_xian_mang",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "水仙芒"
+    },
+    {
+      "code": "4hei_ti",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黑提"
+    },
+    {
+      "code": "4wu_zi_xi_gua",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "无籽西瓜"
+    },
+    {
+      "code": "4wu_zi_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "无籽葡萄"
+    },
+    {
+      "code": "4jin_kou_xiang_jiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "进口香蕉"
+    },
+    {
+      "code": "4jin_kou_long_yan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "进口龙眼"
+    },
+    {
+      "code": "4gong_gan",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "贡柑"
+    },
+    {
+      "code": "4hong_she_guo",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "红蛇果"
+    },
+    {
+      "code": "4shui_jing_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "水晶梨"
+    },
+    {
+      "code": "4mi_you",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蜜柚"
+    },
+    {
+      "code": "4te_xiao_feng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "特小凤"
+    },
+    {
+      "code": "4gan_nan_qi_cheng",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "赣南脐橙"
+    },
+    {
+      "code": "4huang_li",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄梨"
+    },
+    {
+      "code": "4mi_ju",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "蜜橘"
+    },
+    {
+      "code": "4huang_jin_shuai",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "黄金帅"
+    },
+    {
+      "code": "4tao_dai_fu_shi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "套袋富士"
+    },
+    {
+      "code": "4xia_hei_pu_tao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "夏黑葡萄"
+    },
+    {
+      "code": "4long_yan_(_gui_yuan_)",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "龙眼(桂圆)"
+    },
+    {
+      "code": "4di_huang_jiao",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "帝皇蕉"
+    },
+    {
+      "code": "4jing_pin_mi_you",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "精品蜜柚"
+    },
+    {
+      "code": "4shan_xi_fu_shi",
+      "genus_code": "4",
+      "genus": "果品",
+      "name": "陕西富士"
+    }
+  ]
+}

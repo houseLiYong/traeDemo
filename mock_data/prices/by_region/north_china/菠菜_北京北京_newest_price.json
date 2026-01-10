@@ -1,0 +1,67 @@
+{
+  "fetch_time": "2026-01-04 20:24:59",
+  "product_name": "菠菜",
+  "province": "北京",
+  "city": "北京",
+  "region_code": "north_china",
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "orderNo": "cj9dv673uzh5mz8cnj",
+      "remark": "",
+      "list": [
+        {
+          "date": "2024-01-23",
+          "unit": "斤",
+          "address": "北京市昌平区水屯农副产品批发市场",
+          "money": 1.8
+        },
+        {
+          "date": "2024-01-24",
+          "unit": "斤",
+          "address": "北京市顺义区仁和地区石门村西",
+          "money": 3.05
+        },
+        {
+          "date": "2024-01-24",
+          "unit": "斤",
+          "address": "北京丰台区西四环中路136号",
+          "money": 2.7
+        },
+        {
+          "date": "2024-01-24",
+          "unit": "斤",
+          "address": "北京朝阳区十八里店乡周庄路口",
+          "money": 3.3
+        },
+        {
+          "date": "2024-01-24",
+          "unit": "斤",
+          "address": "北京市通州区通惠北路金龙街4号",
+          "money": 2.5
+        },
+        {
+          "date": "2023-03-29",
+          "unit": "斤",
+          "address": "北京市通州区",
+          "money": 2.0
+        },
+        {
+          "date": "2024-01-06",
+          "unit": "斤",
+          "address": "北京顺义区顺鑫石门农产品批发市场",
+          "money": 4.15
+        },
+        {
+          "date": "2022-02-22",
+          "unit": "斤",
+          "address": "北京昌平水屯农副产品批发市场",
+          "money": 2.5
+        }
+      ],
+      "ret_code": "0"
+    }
+  }
+}

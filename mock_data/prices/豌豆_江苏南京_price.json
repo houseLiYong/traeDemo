@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:38",
+  "product_code": "5wan_dou",
+  "product_name": "豌豆",
+  "region": {
+    "province": "江苏",
+    "city": "南京"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "8.8",
+      "orderNo": "vjjklvbmy2cm4c8ch6",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "1"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "8.8",
+      "sample_count": "1",
+      "order_no": "vjjklvbmy2cm4c8ch6"
+    }
+  }
+}

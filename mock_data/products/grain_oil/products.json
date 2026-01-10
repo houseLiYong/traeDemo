@@ -1,0 +1,1744 @@
+{
+  "category": "粮油",
+  "category_code": "3",
+  "description": "粮油类农产品",
+  "total_products": 289,
+  "last_updated": "2026-01-04 19:37:58",
+  "data_source": "农产品行情API",
+  "products": [
+    {
+      "code": "3xian_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "籼米"
+    },
+    {
+      "code": "3bai_zhi_ma",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "白芝麻"
+    },
+    {
+      "code": "3jing_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "粳米"
+    },
+    {
+      "code": "3yu_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "玉米"
+    },
+    {
+      "code": "3da_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "大豆"
+    },
+    {
+      "code": "3cai_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "菜油"
+    },
+    {
+      "code": "3dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆油"
+    },
+    {
+      "code": "3hua_sheng_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花生油"
+    },
+    {
+      "code": "3mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "面粉"
+    },
+    {
+      "code": "3lu_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "绿豆"
+    },
+    {
+      "code": "3hong_xiao_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红小豆"
+    },
+    {
+      "code": "3biao_zhun_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "标准粉"
+    },
+    {
+      "code": "3te_yi_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "特一粉"
+    },
+    {
+      "code": "3te_er_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "特二粉"
+    },
+    {
+      "code": "3xiang_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "香油"
+    },
+    {
+      "code": "3zong_lu_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "棕榈油"
+    },
+    {
+      "code": "3se_la_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "色拉油"
+    },
+    {
+      "code": "3hua_sheng",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花生"
+    },
+    {
+      "code": "3hua_sheng_ren",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花生仁"
+    },
+    {
+      "code": "3xian_mi_wan_xian_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "籼米晚籼米"
+    },
+    {
+      "code": "3jing_mi_pu_tong",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "粳米普通"
+    },
+    {
+      "code": "3cai_you_san_zhuang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "菜油散装"
+    },
+    {
+      "code": "3yi_ji_dou_you_san_zhuang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "一级豆油散装"
+    },
+    {
+      "code": "3nuo_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "糯米"
+    },
+    {
+      "code": "3kui_hua_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "葵花籽"
+    },
+    {
+      "code": "3hei_da_pian_kui_hua_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑大片葵花籽"
+    },
+    {
+      "code": "3zhi_ma_bai_zhi_ma",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "芝麻白芝麻"
+    },
+    {
+      "code": "3wan_xian_dao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "晚籼稻"
+    },
+    {
+      "code": "3zao_xian_dao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "早籼稻"
+    },
+    {
+      "code": "3gao_liang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "高粱"
+    },
+    {
+      "code": "3yun_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "芸豆"
+    },
+    {
+      "code": "3xi_hu_lu_bai_gua_zi_chao_huo",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "西葫芦白瓜籽炒货"
+    },
+    {
+      "code": "3S_3_3_you_kui",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "S33油葵"
+    },
+    {
+      "code": "3hei_zhong_pian_zi_gua_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑中片籽瓜子"
+    },
+    {
+      "code": "3da_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "大米"
+    },
+    {
+      "code": "3shan_cha_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "山茶油"
+    },
+    {
+      "code": "3gan_lan_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "橄榄油"
+    },
+    {
+      "code": "3yu_mi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "玉米油"
+    },
+    {
+      "code": "3cai_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "菜籽油"
+    },
+    {
+      "code": "3kui_hua_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "葵花籽油"
+    },
+    {
+      "code": "3huo_ma_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "火麻油"
+    },
+    {
+      "code": "3ya_ma_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "亚麻籽油"
+    },
+    {
+      "code": "3hong_hua_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红花籽油"
+    },
+    {
+      "code": "3he_tao_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "核桃油"
+    },
+    {
+      "code": "3huang_qiu_kui_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黄秋葵油"
+    },
+    {
+      "code": "3huang_jie_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黄芥油"
+    },
+    {
+      "code": "3xing_ren_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "杏仁油"
+    },
+    {
+      "code": "3su_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "苏籽油"
+    },
+    {
+      "code": "3cha_ye_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "茶叶籽油"
+    },
+    {
+      "code": "3hua_jiao_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花椒油"
+    },
+    {
+      "code": "3mu_dan_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "牡丹籽油"
+    },
+    {
+      "code": "3zhi_ma_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "芝麻油"
+    },
+    {
+      "code": "3ye_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "椰子油"
+    },
+    {
+      "code": "3shi_liu_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "石榴籽油"
+    },
+    {
+      "code": "3wen_guan_guo_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "文冠果油"
+    },
+    {
+      "code": "3shan_tong_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "山桐子油"
+    },
+    {
+      "code": "3mian_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "棉籽油"
+    },
+    {
+      "code": "3ma_pao_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "马泡油"
+    },
+    {
+      "code": "3mi_kang_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "米糠油"
+    },
+    {
+      "code": "3mu_jiang_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "木姜油"
+    },
+    {
+      "code": "3zhen_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "榛子油"
+    },
+    {
+      "code": "3dong_wu_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "动物油"
+    },
+    {
+      "code": "3yan",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "盐"
+    },
+    {
+      "code": "3wei_jing",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "味精"
+    },
+    {
+      "code": "3ji_jing",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "鸡精"
+    },
+    {
+      "code": "3tang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "糖"
+    },
+    {
+      "code": "3cu",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "醋"
+    },
+    {
+      "code": "3jiang_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "酱油"
+    },
+    {
+      "code": "3hao_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "蚝油"
+    },
+    {
+      "code": "3diao_wei_jiang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "调味酱"
+    },
+    {
+      "code": "3duo_jiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "剁椒"
+    },
+    {
+      "code": "3diao_wei_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "调味油"
+    },
+    {
+      "code": "3liao_jiu",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "料酒"
+    },
+    {
+      "code": "3huo_guo_liao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "火锅料"
+    },
+    {
+      "code": "3diao_wei_liao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "调味料"
+    },
+    {
+      "code": "3tang_liao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "汤料"
+    },
+    {
+      "code": "3pao_jiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "泡椒"
+    },
+    {
+      "code": "3lu_liao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "卤料"
+    },
+    {
+      "code": "3diao_wei_zhi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "调味汁"
+    },
+    {
+      "code": "3gan_la_jiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "干辣椒"
+    },
+    {
+      "code": "3la_jiao_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "辣椒粉"
+    },
+    {
+      "code": "3hu_jiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "胡椒"
+    },
+    {
+      "code": "3zi_ran",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "孜然"
+    },
+    {
+      "code": "3hua_jiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花椒"
+    },
+    {
+      "code": "3gui_pi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "桂皮"
+    },
+    {
+      "code": "3chen_pi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "陈皮"
+    },
+    {
+      "code": "3ba_jiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "八角"
+    },
+    {
+      "code": "3jiang_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "姜粉"
+    },
+    {
+      "code": "3xiang_sha_ren",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "香砂仁"
+    },
+    {
+      "code": "3xiang_cao_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "香草豆"
+    },
+    {
+      "code": "3cao_guo",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "草果"
+    },
+    {
+      "code": "3jie_cai_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "芥菜籽"
+    },
+    {
+      "code": "3hua_jiao_zhi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花椒枝"
+    },
+    {
+      "code": "3yang_cong_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "洋葱粉"
+    },
+    {
+      "code": "3sha_cong_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "沙葱粉"
+    },
+    {
+      "code": "3zi_ran_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "孜然粉"
+    },
+    {
+      "code": "3hu_jiao_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "胡椒粉"
+    },
+    {
+      "code": "3hua_jiao_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花椒粉"
+    },
+    {
+      "code": "3ba_jiao_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "八角粉"
+    },
+    {
+      "code": "3gui_pi_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "桂皮粉"
+    },
+    {
+      "code": "3dou_kou_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆蔻粉"
+    },
+    {
+      "code": "3dian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "淀粉"
+    },
+    {
+      "code": "3nian_mi_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "粘米粉"
+    },
+    {
+      "code": "3huang_dou_mian",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黄豆面"
+    },
+    {
+      "code": "3huang_mi_mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黄米面粉"
+    },
+    {
+      "code": "3yan_mai_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "燕麦粉"
+    },
+    {
+      "code": "3ma_ti_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "马蹄粉"
+    },
+    {
+      "code": "3gao_liang_mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "高粱面粉"
+    },
+    {
+      "code": "3yu_mi_mian",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "玉米面"
+    },
+    {
+      "code": "3dou_mian",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆面"
+    },
+    {
+      "code": "3hong_dou_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红豆粉"
+    },
+    {
+      "code": "3nuo_mi_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "糯米粉"
+    },
+    {
+      "code": "3mu_shu_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "木薯粉"
+    },
+    {
+      "code": "3hong_shu_gan_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红薯干粉"
+    },
+    {
+      "code": "3hei_xiao_mi_mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑小米面粉"
+    },
+    {
+      "code": "3lu_dou_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "绿豆粉"
+    },
+    {
+      "code": "3shu_mi_mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黍米面粉"
+    },
+    {
+      "code": "3wan_dou_mian",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豌豆面"
+    },
+    {
+      "code": "3shan_yu_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "山芋粉"
+    },
+    {
+      "code": "3quan_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "全粉"
+    },
+    {
+      "code": "3dou_chi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆豉"
+    },
+    {
+      "code": "3dou_fu",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆腐"
+    },
+    {
+      "code": "3xiang_gan",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "香干"
+    },
+    {
+      "code": "3fu_ru",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "腐乳"
+    },
+    {
+      "code": "3qian_zhang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "千张"
+    },
+    {
+      "code": "3lan_hua_gan",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "兰花干"
+    },
+    {
+      "code": "3su_ji",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "素鸡"
+    },
+    {
+      "code": "3fu_zhu",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "腐竹"
+    },
+    {
+      "code": "3dou_fu_pi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆腐皮"
+    },
+    {
+      "code": "3jiang_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "酱豆"
+    },
+    {
+      "code": "3dan_bai_rou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "蛋白肉"
+    },
+    {
+      "code": "3shi_yong_dou_bing",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "食用豆饼"
+    },
+    {
+      "code": "3la_ba_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "腊八豆"
+    },
+    {
+      "code": "3dou_sun",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆笋"
+    },
+    {
+      "code": "3fang_bian_cai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "方便菜"
+    },
+    {
+      "code": "3dou_qian_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆钱子"
+    },
+    {
+      "code": "3dou_juan",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆卷"
+    },
+    {
+      "code": "3na_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "纳豆"
+    },
+    {
+      "code": "3su_huo_tui",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "素火腿"
+    },
+    {
+      "code": "3cu_pao_hei_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "醋泡黑豆"
+    },
+    {
+      "code": "3man_tou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "馒头"
+    },
+    {
+      "code": "3men_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "焖子"
+    },
+    {
+      "code": "3mi_xian",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "米线"
+    },
+    {
+      "code": "3mian_tiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "面条"
+    },
+    {
+      "code": "3jiao_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "饺子"
+    },
+    {
+      "code": "3tang_yuan",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "汤圆"
+    },
+    {
+      "code": "3bao_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "包子"
+    },
+    {
+      "code": "3fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "粉"
+    },
+    {
+      "code": "3mian_jin",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "面筋"
+    },
+    {
+      "code": "3hun_tun",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "馄饨"
+    },
+    {
+      "code": "3zhi_ma",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "芝麻"
+    },
+    {
+      "code": "3cai_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "菜籽"
+    },
+    {
+      "code": "3cha_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "茶籽"
+    },
+    {
+      "code": "3mian_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "棉籽"
+    },
+    {
+      "code": "3bi_ma",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "蓖麻"
+    },
+    {
+      "code": "3hu_ma_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "胡麻籽"
+    },
+    {
+      "code": "3ya_ma_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "亚麻籽"
+    },
+    {
+      "code": "3tong_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "桐籽"
+    },
+    {
+      "code": "3su_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "苏籽"
+    },
+    {
+      "code": "3qing_ci_guo",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "青刺果"
+    },
+    {
+      "code": "3you_gan_lan",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "油橄榄"
+    },
+    {
+      "code": "3hong_hua_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红花籽"
+    },
+    {
+      "code": "3qiu_kui_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "秋葵籽"
+    },
+    {
+      "code": "3you_zha_guo",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "油渣果"
+    },
+    {
+      "code": "3you_zong_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "油棕籽"
+    },
+    {
+      "code": "3yin_qi_guo",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "印奇果"
+    },
+    {
+      "code": "3hong_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红豆"
+    },
+    {
+      "code": "3can_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "蚕豆"
+    },
+    {
+      "code": "3hei_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑豆"
+    },
+    {
+      "code": "3gan_wan_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "干豌豆"
+    },
+    {
+      "code": "3ying_zui_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "鹰嘴豆"
+    },
+    {
+      "code": "3xiong_mao_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "熊猫豆"
+    },
+    {
+      "code": "3hua_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花豆"
+    },
+    {
+      "code": "3jiang_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "江豆"
+    },
+    {
+      "code": "3bing_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "兵豆"
+    },
+    {
+      "code": "3you_sha_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "油莎豆"
+    },
+    {
+      "code": "3zhu_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "竹豆"
+    },
+    {
+      "code": "3xiao_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "小米"
+    },
+    {
+      "code": "3yu_mi_li",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "玉米粒"
+    },
+    {
+      "code": "3da_mai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "大麦"
+    },
+    {
+      "code": "3xiao_mai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "小麦"
+    },
+    {
+      "code": "3yan_mai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "燕麦"
+    },
+    {
+      "code": "3li_mai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "藜麦"
+    },
+    {
+      "code": "3qiao_mai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "荞麦"
+    },
+    {
+      "code": "3qing_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "青稞"
+    },
+    {
+      "code": "3hong_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红米"
+    },
+    {
+      "code": "3zi_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "紫米"
+    },
+    {
+      "code": "3hei_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑米"
+    },
+    {
+      "code": "3yi_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "薏米"
+    },
+    {
+      "code": "3ku_qiao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "苦荞"
+    },
+    {
+      "code": "3mi_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "糜子"
+    },
+    {
+      "code": "3zao_jiao_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "皂角米"
+    },
+    {
+      "code": "3zi_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "穇子米"
+    },
+    {
+      "code": "3wu_gu_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "五谷米"
+    },
+    {
+      "code": "3han_dao",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "旱稻"
+    },
+    {
+      "code": "3dong_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "冻米"
+    },
+    {
+      "code": "3huang_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黄米"
+    },
+    {
+      "code": "3dao_gu",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "稻谷"
+    },
+    {
+      "code": "3shu_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黍子"
+    },
+    {
+      "code": "3cao_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "糙米"
+    },
+    {
+      "code": "3jia_na_li_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "加纳利子"
+    },
+    {
+      "code": "3yan_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "岩米"
+    },
+    {
+      "code": "3ye_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "野米"
+    },
+    {
+      "code": "3qi_ya_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "奇亚籽"
+    },
+    {
+      "code": "3yu_mi_shen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "玉米糁"
+    },
+    {
+      "code": "3dao_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "稻壳"
+    },
+    {
+      "code": "3mai_fu",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "麦麸"
+    },
+    {
+      "code": "3dou_po",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆粕"
+    },
+    {
+      "code": "3mai_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "麦壳"
+    },
+    {
+      "code": "3qiao_mai_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "荞麦壳"
+    },
+    {
+      "code": "3gao_liang_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "高粱壳"
+    },
+    {
+      "code": "3hua_sheng_po",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花生粕"
+    },
+    {
+      "code": "3hua_sheng_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花生壳"
+    },
+    {
+      "code": "3cai_ku",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "菜枯"
+    },
+    {
+      "code": "3cha_ku",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "茶枯"
+    },
+    {
+      "code": "3you_kui_bing",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "油葵饼"
+    },
+    {
+      "code": "3mian_zi_ke",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "棉籽壳"
+    },
+    {
+      "code": "3mian_zha",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "棉渣"
+    },
+    {
+      "code": "3gua_mian",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "挂面"
+    },
+    {
+      "code": "3you_mai",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "油麦"
+    },
+    {
+      "code": "3hei_zhi_ma",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑芝麻"
+    },
+    {
+      "code": "3dong_bei_da_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "东北大米"
+    },
+    {
+      "code": "3he_bei_xiao_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "河北小米"
+    },
+    {
+      "code": "3huang_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黄豆"
+    },
+    {
+      "code": "3yi_ji_da_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "一级大米"
+    },
+    {
+      "code": "3shi_ba_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "十八豆"
+    },
+    {
+      "code": "3hei_xiang_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑香米"
+    },
+    {
+      "code": "3te_yi_mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "特一面粉"
+    },
+    {
+      "code": "3long_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "龙豆"
+    },
+    {
+      "code": "3pu_tong_da_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "普通大米"
+    },
+    {
+      "code": "3yi_ren_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "薏仁米"
+    },
+    {
+      "code": "3gao_liang_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "高粱米"
+    },
+    {
+      "code": "3jia_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "架豆"
+    },
+    {
+      "code": "3pu_tong_mian_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "普通面粉"
+    },
+    {
+      "code": "3da_dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "大豆油"
+    },
+    {
+      "code": "3te_jing_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "特精粉"
+    },
+    {
+      "code": "3diao_he_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "调和油"
+    },
+    {
+      "code": "3qing_wan_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "青豌豆"
+    },
+    {
+      "code": "3you_zhi_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "优质米"
+    },
+    {
+      "code": "3qiao_mai_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "荞麦米"
+    },
+    {
+      "code": "3dou_ban",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆板"
+    },
+    {
+      "code": "3da_huang_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "大黄米"
+    },
+    {
+      "code": "3hua_yu_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花玉米"
+    },
+    {
+      "code": "3jin_long_yu_yu_mi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "金龙鱼玉米油"
+    },
+    {
+      "code": "3lu_hua_chun_xiang_cai_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "鲁花纯香菜籽油"
+    },
+    {
+      "code": "3dong_yu_mi_（_zhi_）",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "冻玉米（支）"
+    },
+    {
+      "code": "3ao_xing_chun_xiang_ya_zha_cai_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "奥星纯香压榨菜籽油"
+    },
+    {
+      "code": "3hong_gao_liang",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "红高粱"
+    },
+    {
+      "code": "3jing_mi_(_pu_tong_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "粳米(普通)"
+    },
+    {
+      "code": "3jin_long_yu_hua_sheng_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "金龙鱼花生油"
+    },
+    {
+      "code": "3bai_wan_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "白碗豆"
+    },
+    {
+      "code": "3lin_long_da_dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "麟龙大豆油"
+    },
+    {
+      "code": "3fu_lin_men_da_dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "福临门大豆油"
+    },
+    {
+      "code": "3yi_ji_dou_you_(_san_zhuang_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "一级豆油(散装)"
+    },
+    {
+      "code": "3jing_yu_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "净玉米"
+    },
+    {
+      "code": "3xian_mi_(_wan_xian_mi_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "籼米(晚籼米)"
+    },
+    {
+      "code": "3cai_you_(_san_zhuang_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "菜油(散装)"
+    },
+    {
+      "code": "3dou_ya_huang_dou_（_bian_li_）",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆芽黄豆（扁粒）"
+    },
+    {
+      "code": "3bai_yun_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "白芸豆"
+    },
+    {
+      "code": "3dong_bei_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "东北米"
+    },
+    {
+      "code": "3dong_bei_huang_dou_(_da_li_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "东北黄豆(大粒)"
+    },
+    {
+      "code": "3jin_long_yu_da_dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "金龙鱼大豆油"
+    },
+    {
+      "code": "3hei_zhi_ma_（_cheng_pin_）",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑芝麻（成品）"
+    },
+    {
+      "code": "3zhong_xian_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "中籼米"
+    },
+    {
+      "code": "3zhong_chang_cai_zi_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "中昌菜籽油"
+    },
+    {
+      "code": "3tian_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "甜豆"
+    },
+    {
+      "code": "3dong_bei_lu_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "东北绿豆"
+    },
+    {
+      "code": "3jin_long_yu_diao_he_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "金龙鱼调和油"
+    },
+    {
+      "code": "3dong_bei_huang_dou_（_xiao_li_）",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "东北黄豆（小粒）"
+    },
+    {
+      "code": "3xiao_yi_ren_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "小薏仁米"
+    },
+    {
+      "code": "3fu_lin_men_gu_wu_diao_he_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "福临门谷物调和油"
+    },
+    {
+      "code": "3zhi_ma_(_bai_zhi_ma_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "芝麻(白芝麻)"
+    },
+    {
+      "code": "3hua_yun_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "花芸豆"
+    },
+    {
+      "code": "3chang_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "长豆"
+    },
+    {
+      "code": "3lu_hua_kui_hua_ren_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "鲁花葵花仁油"
+    },
+    {
+      "code": "3sha_ou_da_dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "沙鸥大豆油"
+    },
+    {
+      "code": "3hei_zhi_ma_（_mao_huo_）",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "黑芝麻（毛货）"
+    },
+    {
+      "code": "3yu_mi_fen",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "玉米粉"
+    },
+    {
+      "code": "3da_yi_ren_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "大薏仁米"
+    },
+    {
+      "code": "3wan_xian_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "晚籼米"
+    },
+    {
+      "code": "3qiao_mi_(_guo_bao_)",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "桥米(国宝)"
+    },
+    {
+      "code": "3tian_men_huang_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "天门黄豆"
+    },
+    {
+      "code": "3dou_ya_huang_dou_（_xiao_yuan_li_）",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "豆芽黄豆（小园粒）"
+    },
+    {
+      "code": "3mao_dou_zi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "毛豆籽"
+    },
+    {
+      "code": "3gao_liang_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "高梁米"
+    },
+    {
+      "code": "3yuan_bao_da_dou_you",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "元宝大豆油"
+    },
+    {
+      "code": "3chang_si_ji_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "长四季豆"
+    },
+    {
+      "code": "3zao_xian_mi",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "早籼米"
+    },
+    {
+      "code": "3an_hui_huang_dou",
+      "genus_code": "3",
+      "genus": "粮油",
+      "name": "安徽黄豆"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:47:33",
+  "product_code": "5wan_dou_jian",
+  "product_name": "豌豆尖",
+  "region": {
+    "province": "四川",
+    "city": "成都"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": null,
+      "avg": null,
+      "orderNo": "o96m3pjypibu2tbyr7",
+      "remark": "没有找到相关价格！",
+      "ret_code": "-1",
+      "sample": null
+    },
+    "price_info": {
+      "unit": null,
+      "avg_price": null,
+      "sample_count": null,
+      "order_no": "o96m3pjypibu2tbyr7"
+    }
+  }
+}

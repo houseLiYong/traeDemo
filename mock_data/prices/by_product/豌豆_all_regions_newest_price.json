@@ -1,0 +1,30 @@
+{
+  "product_name": "豌豆",
+  "last_updated": "2026-01-04 20:24:52",
+  "regions": [
+    {
+      "province": "江苏",
+      "city": "南京",
+      "region_code": "east_china",
+      "fetch_time": "2026-01-04 20:24:52",
+      "api_response": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "orderNo": "3akaew2979fitw4oln",
+          "remark": "",
+          "list": [
+            {
+              "date": "2020-08-24",
+              "unit": "斤",
+              "address": "江苏南京市六合区",
+              "money": 8.8
+            }
+          ],
+          "ret_code": "0"
+        }
+      }
+    }
+  ]
+}

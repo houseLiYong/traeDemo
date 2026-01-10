@@ -1,0 +1,66 @@
+{
+  "product_name": "莲藕",
+  "last_updated": "2026-01-04 20:25:06",
+  "regions": [
+    {
+      "province": "湖北",
+      "city": "武汉",
+      "region_code": "central_china",
+      "fetch_time": "2026-01-04 20:25:06",
+      "api_response": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "orderNo": "0wn6pthjjkvpn605pf",
+          "remark": "",
+          "list": [
+            {
+              "date": "2021-01-21",
+              "unit": "斤",
+              "address": "湖北武汉市东西湖区",
+              "money": 1.93
+            },
+            {
+              "date": "2020-03-16",
+              "unit": "斤",
+              "address": "湖北武汉市江夏区",
+              "money": 1.6
+            },
+            {
+              "date": "2020-12-25",
+              "unit": "斤",
+              "address": "湖北武汉市新洲区",
+              "money": 2.0
+            },
+            {
+              "date": "2020-04-25",
+              "unit": "斤",
+              "address": "湖北武汉市汉南区",
+              "money": 1.0
+            },
+            {
+              "date": "2020-08-23",
+              "unit": "斤",
+              "address": "湖北武汉市江岸区",
+              "money": 3.5
+            },
+            {
+              "date": "2021-01-19",
+              "unit": "斤",
+              "address": "湖北武汉市蔡甸区",
+              "money": 2.6
+            },
+            {
+              "date": "2020-11-09",
+              "unit": "斤",
+              "address": "湖北武汉白沙洲农副产品大市场",
+              "money": 2.5
+            }
+          ],
+          "ret_code": "0"
+        }
+      }
+    }
+  ]
+}

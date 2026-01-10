@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:48",
+  "product_code": "5lian_ou",
+  "product_name": "莲藕",
+  "region": {
+    "province": "湖北",
+    "city": "武汉"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "2.16",
+      "orderNo": "tbvhsrivttdpc8ntv5",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "7"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "2.16",
+      "sample_count": "7",
+      "order_no": "tbvhsrivttdpc8ntv5"
+    }
+  }
+}

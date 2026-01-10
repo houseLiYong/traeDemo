@@ -1,0 +1,1096 @@
+{
+  "category": "水产",
+  "category_code": "2",
+  "description": "水产类农产品",
+  "total_products": 181,
+  "last_updated": "2026-01-04 19:37:58",
+  "data_source": "农产品行情API",
+  "products": [
+    {
+      "code": "2xiao_huang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "小黄鱼"
+    },
+    {
+      "code": "2ma_ba_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "马鲅鱼"
+    },
+    {
+      "code": "2zhang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "章鱼"
+    },
+    {
+      "code": "2da_huang_hua_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "大黄花鱼"
+    },
+    {
+      "code": "2bian_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鳊鱼"
+    },
+    {
+      "code": "2lian_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲢鱼"
+    },
+    {
+      "code": "2li_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲤鱼"
+    },
+    {
+      "code": "2cao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "草鱼"
+    },
+    {
+      "code": "2ji_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲫鱼"
+    },
+    {
+      "code": "2dai_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "带鱼"
+    },
+    {
+      "code": "2dui_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "对虾"
+    },
+    {
+      "code": "2da_dai_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "大带鱼"
+    },
+    {
+      "code": "2xiao_dai_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "小带鱼"
+    },
+    {
+      "code": "2da_huang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "大黄鱼"
+    },
+    {
+      "code": "2da_ping_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "大平鱼"
+    },
+    {
+      "code": "2xiao_ping_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "小平鱼"
+    },
+    {
+      "code": "2hei_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黑鱼"
+    },
+    {
+      "code": "2ni_qiu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "泥鳅"
+    },
+    {
+      "code": "2huang_shan",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黄鳝"
+    },
+    {
+      "code": "2yang_zhi_nian_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "养殖鲶鱼"
+    },
+    {
+      "code": "2ye_sheng_nian_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "野生鲶鱼"
+    },
+    {
+      "code": "2wu_chang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "武昌鱼"
+    },
+    {
+      "code": "2luo_fei_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "罗非鱼"
+    },
+    {
+      "code": "2huo_gui_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "活鳜鱼"
+    },
+    {
+      "code": "2hong_zun_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "虹鳟鱼"
+    },
+    {
+      "code": "2lu_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲈鱼"
+    },
+    {
+      "code": "2shi_ban_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "石斑鱼"
+    },
+    {
+      "code": "2jia_ji_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "加吉鱼"
+    },
+    {
+      "code": "2bai_shan_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "白鳝鱼"
+    },
+    {
+      "code": "2hai_can",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海参"
+    },
+    {
+      "code": "2hai_man",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海鳗"
+    },
+    {
+      "code": "2zhen_diao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "真鲷"
+    },
+    {
+      "code": "2shan_bei",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "扇贝"
+    },
+    {
+      "code": "2niu_wa",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "牛蛙"
+    },
+    {
+      "code": "2tian_ji",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "田鸡"
+    },
+    {
+      "code": "2rou_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "肉蟹"
+    },
+    {
+      "code": "2jiang_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "江蟹"
+    },
+    {
+      "code": "2suo_zi_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "梭子蟹"
+    },
+    {
+      "code": "2qing_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "青蟹"
+    },
+    {
+      "code": "2ren_gong_jia_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "人工甲鱼"
+    },
+    {
+      "code": "2ye_sheng_jia_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "野生甲鱼"
+    },
+    {
+      "code": "2wu_gui",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "乌龟"
+    },
+    {
+      "code": "2bao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲍鱼"
+    },
+    {
+      "code": "2ji_wei_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "基围虾"
+    },
+    {
+      "code": "2cao_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "草虾"
+    },
+    {
+      "code": "2tu_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "土虾"
+    },
+    {
+      "code": "2ao_zhou_long_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "澳洲龙虾"
+    },
+    {
+      "code": "2mei_zhou_long_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "美洲龙虾"
+    },
+    {
+      "code": "2ge_li",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蛤蜊"
+    },
+    {
+      "code": "2hai_li",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海蛎"
+    },
+    {
+      "code": "2dan_cai_xian",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "淡菜鲜"
+    },
+    {
+      "code": "2cheng_zi",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蛏子"
+    },
+    {
+      "code": "2man_yu_gan",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鳗鱼干"
+    },
+    {
+      "code": "2zi_cai",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "紫菜"
+    },
+    {
+      "code": "2sha_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲨鱼"
+    },
+    {
+      "code": "2ye_sheng_da_huang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "野生大黄鱼"
+    },
+    {
+      "code": "2shen_shui_wang_xiang_da_huang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "深水网箱大黄鱼"
+    },
+    {
+      "code": "2xiao_huang_hua_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "小黄花鱼"
+    },
+    {
+      "code": "2huo_li_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "活鲤鱼"
+    },
+    {
+      "code": "2bai_lian_huo_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "白鲢活鱼"
+    },
+    {
+      "code": "2huo_cao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "活草鱼"
+    },
+    {
+      "code": "2huo_ji_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "活鲫鱼"
+    },
+    {
+      "code": "2ba_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲅鱼"
+    },
+    {
+      "code": "2hua_lian_huo_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "花鲢活鱼"
+    },
+    {
+      "code": "2zhao_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "沼虾"
+    },
+    {
+      "code": "2ke_dou",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蝌蚪"
+    },
+    {
+      "code": "2yu_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鱼苗"
+    },
+    {
+      "code": "2jia_yu_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "甲鱼苗"
+    },
+    {
+      "code": "2xia_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "虾苗"
+    },
+    {
+      "code": "2xie_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蟹苗"
+    },
+    {
+      "code": "2ni_qiu_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "泥鳅苗"
+    },
+    {
+      "code": "2huang_shan_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黄鳝苗"
+    },
+    {
+      "code": "2wa_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蛙苗"
+    },
+    {
+      "code": "2hao_miao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蚝苗"
+    },
+    {
+      "code": "2wa",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蛙"
+    },
+    {
+      "code": "2jia_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "甲鱼"
+    },
+    {
+      "code": "2zhen_zhu_bei",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "珍珠贝"
+    },
+    {
+      "code": "2he_bang",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "河蚌"
+    },
+    {
+      "code": "2mu_li",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "牡蛎"
+    },
+    {
+      "code": "2qing_kou",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "青口"
+    },
+    {
+      "code": "2hai_xian_bei_lei",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海鲜贝类"
+    },
+    {
+      "code": "2dan_shui_bei_lei",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "淡水贝类"
+    },
+    {
+      "code": "2hai_xian_li_he_zhuang",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海鲜礼盒装"
+    },
+    {
+      "code": "2yin_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "银鱼"
+    },
+    {
+      "code": "2qing_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "青鱼"
+    },
+    {
+      "code": "2nian_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲶鱼"
+    },
+    {
+      "code": "2gui_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鳜鱼"
+    },
+    {
+      "code": "2li_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鳢鱼"
+    },
+    {
+      "code": "2chang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲳鱼"
+    },
+    {
+      "code": "2huang_sang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黄颡鱼"
+    },
+    {
+      "code": "2xun_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲟鱼"
+    },
+    {
+      "code": "2man_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鳗鱼"
+    },
+    {
+      "code": "2qiao_zui_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "翘嘴鲌鱼"
+    },
+    {
+      "code": "2tai_yang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "太阳鱼"
+    },
+    {
+      "code": "2yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鮠鱼"
+    },
+    {
+      "code": "2dou_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "斗鱼"
+    },
+    {
+      "code": "2tang_shi",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "塘鲺"
+    },
+    {
+      "code": "2yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鮰鱼"
+    },
+    {
+      "code": "2xiong_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "雄鱼"
+    },
+    {
+      "code": "2dao_ci",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "倒刺鲃"
+    },
+    {
+      "code": "2shi_pa_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "石爬鱼"
+    },
+    {
+      "code": "2hua_gu_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "花骨鱼"
+    },
+    {
+      "code": "2shui_feng_zi_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "水蜂子鱼"
+    },
+    {
+      "code": "2hong_niang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "红娘鱼"
+    },
+    {
+      "code": "2xia_hu_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "虾虎鱼"
+    },
+    {
+      "code": "2ba_sha_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "巴沙鱼"
+    },
+    {
+      "code": "2huang_hua_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黄花鱼"
+    },
+    {
+      "code": "2zhen_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "针鱼"
+    },
+    {
+      "code": "2gui_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲑鱼"
+    },
+    {
+      "code": "2er_liao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "饵料鱼"
+    },
+    {
+      "code": "2fu_gui_ban",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "富贵斑"
+    },
+    {
+      "code": "2dao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "刀鱼"
+    },
+    {
+      "code": "2bi_mu_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "比目鱼"
+    },
+    {
+      "code": "2ma_ha_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "马哈鱼"
+    },
+    {
+      "code": "2suo_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "梭鱼"
+    },
+    {
+      "code": "2sha_guang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "沙光鱼"
+    },
+    {
+      "code": "2jin_qiang_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "金枪鱼"
+    },
+    {
+      "code": "2sha_gan_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "沙甘鱼"
+    },
+    {
+      "code": "2long_tou_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "龙头鱼"
+    },
+    {
+      "code": "2hua_zi_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "滑子鱼"
+    },
+    {
+      "code": "2san_wen_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "三文鱼"
+    },
+    {
+      "code": "2bian_zi_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "辫子鱼"
+    },
+    {
+      "code": "2tiao_tiao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "跳跳鱼"
+    },
+    {
+      "code": "2bao_gong_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "包公鱼"
+    },
+    {
+      "code": "2hei_shi_ban",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黑石斑"
+    },
+    {
+      "code": "2da_zha_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "大闸蟹"
+    },
+    {
+      "code": "2he_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "河蟹"
+    },
+    {
+      "code": "2hai_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海蟹"
+    },
+    {
+      "code": "2zhao_chao_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "招潮蟹"
+    },
+    {
+      "code": "2shi_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "石蟹"
+    },
+    {
+      "code": "2xiao_long_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "小龙虾"
+    },
+    {
+      "code": "2mi_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "米虾"
+    },
+    {
+      "code": "2long_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "龙虾"
+    },
+    {
+      "code": "2dan_shui_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "淡水虾"
+    },
+    {
+      "code": "2hai_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海虾"
+    },
+    {
+      "code": "2qing_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "青虾"
+    },
+    {
+      "code": "2pi_pi_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "皮皮虾"
+    },
+    {
+      "code": "2dan_shui_luo",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "淡水螺"
+    },
+    {
+      "code": "2hai_luo",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海螺"
+    },
+    {
+      "code": "2mo_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "墨鱼"
+    },
+    {
+      "code": "2you_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鱿鱼"
+    },
+    {
+      "code": "2hai_zhe",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海蜇"
+    },
+    {
+      "code": "2ni_ding",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "泥丁"
+    },
+    {
+      "code": "2ni_luo",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "泥螺"
+    },
+    {
+      "code": "2sha_chong",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "沙虫"
+    },
+    {
+      "code": "2ma_huang",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蚂蟥"
+    },
+    {
+      "code": "2hai_bai_cai",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海白菜"
+    },
+    {
+      "code": "2hai_dai",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海带"
+    },
+    {
+      "code": "2hai_zao",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海藻"
+    },
+    {
+      "code": "2jin_li",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "锦鲤"
+    },
+    {
+      "code": "2jin_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "金鱼"
+    },
+    {
+      "code": "2re_dai_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "热带鱼"
+    },
+    {
+      "code": "2pao_dan_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "炮弹鱼"
+    },
+    {
+      "code": "2yan_zhi_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "胭脂鱼"
+    },
+    {
+      "code": "2duo_bao_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "多宝鱼"
+    },
+    {
+      "code": "2ang_ci_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "昂刺鱼"
+    },
+    {
+      "code": "2ga_ya",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "嘎牙"
+    },
+    {
+      "code": "2zi_bei",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "紫贝"
+    },
+    {
+      "code": "2bai_lian",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "白鲢"
+    },
+    {
+      "code": "2bai_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "白鱼"
+    },
+    {
+      "code": "2gui_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "桂鱼"
+    },
+    {
+      "code": "2hua_lian",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "花鲢"
+    },
+    {
+      "code": "2he_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "河虾"
+    },
+    {
+      "code": "2bai_ge",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "白蛤"
+    },
+    {
+      "code": "2mian_bao_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "面包蟹"
+    },
+    {
+      "code": "2tian_luo",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "田螺"
+    },
+    {
+      "code": "2wen_ge",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "文蛤"
+    },
+    {
+      "code": "2bai_xia",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "白虾"
+    },
+    {
+      "code": "2hong_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "红鮰鱼"
+    },
+    {
+      "code": "2luo_si",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "螺蛳"
+    },
+    {
+      "code": "2gui_yu_(_gui_yu_)",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鳜鱼(桂鱼)"
+    },
+    {
+      "code": "2gong_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "公蟹"
+    },
+    {
+      "code": "2si_luo",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "蛳螺"
+    },
+    {
+      "code": "2qing_hai_dai",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "青海带"
+    },
+    {
+      "code": "2jia_yu_（_zan_yang_）",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "甲鱼（暂养）"
+    },
+    {
+      "code": "2lian_zi_yu",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "鲢子鱼"
+    },
+    {
+      "code": "2jia_yu_（_wen_shi_）",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "甲鱼（温室）"
+    },
+    {
+      "code": "2hai_dai_jie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "海带结"
+    },
+    {
+      "code": "2hei_yu_(_wu_li_）",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黑鱼(乌鳢）"
+    },
+    {
+      "code": "2mu_xie",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "母蟹"
+    },
+    {
+      "code": "2huang_shan_(_shan_yu_)",
+      "genus_code": "2",
+      "genus": "水产",
+      "name": "黄鳝(鳝鱼)"
+    }
+  ]
+}

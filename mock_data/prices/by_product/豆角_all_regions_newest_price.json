@@ -1,0 +1,66 @@
+{
+  "product_name": "豆角",
+  "last_updated": "2026-01-04 20:25:03",
+  "regions": [
+    {
+      "province": "河北",
+      "city": "邯郸",
+      "region_code": "north_china",
+      "fetch_time": "2026-01-04 20:25:03",
+      "api_response": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "orderNo": "cmme9ge10f2vvp6xug",
+          "remark": "",
+          "list": [
+            {
+              "date": "2024-01-24",
+              "unit": "斤",
+              "address": "邯郸市馆陶县北环路8号",
+              "money": 4.0
+            },
+            {
+              "date": "2021-11-29",
+              "unit": "斤",
+              "address": "河北省邯郸市魏县",
+              "money": 3.7
+            },
+            {
+              "date": "2021-03-20",
+              "unit": "斤",
+              "address": "河北邯郸市永年区",
+              "money": 3.0
+            },
+            {
+              "date": "2021-02-20",
+              "unit": "斤",
+              "address": "河北邯郸市丛台区",
+              "money": 1.23
+            },
+            {
+              "date": "2020-08-10",
+              "unit": "斤",
+              "address": "河北邯郸市大名县",
+              "money": 0.69
+            },
+            {
+              "date": "2020-11-08",
+              "unit": "斤",
+              "address": "河北省邯郸市（馆陶）金凤禽蛋农贸批发市场",
+              "money": 2.0
+            },
+            {
+              "date": "2020-11-09",
+              "unit": "斤",
+              "address": "河北邯郸（魏县）天仙果品农贸批发交易市场",
+              "money": 2.4
+            }
+          ],
+          "ret_code": "0"
+        }
+      }
+    }
+  ]
+}

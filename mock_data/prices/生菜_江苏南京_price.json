@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:41",
+  "product_code": "5sheng_cai",
+  "product_name": "生菜",
+  "region": {
+    "province": "江苏",
+    "city": "南京"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "2.33",
+      "orderNo": "mub6jaeupwau5h9v3d",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "2"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "2.33",
+      "sample_count": "2",
+      "order_no": "mub6jaeupwau5h9v3d"
+    }
+  }
+}

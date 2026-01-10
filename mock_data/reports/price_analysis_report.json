@@ -1,0 +1,267 @@
+{
+  "analysis_time": "2026-01-04 19:49:32",
+  "total_queries": 10,
+  "valid_prices_count": 7,
+  "invalid_prices_count": 3,
+  "success_rate": 70.0,
+  "valid_prices": [
+    {
+      "product_code": "5wan_dou",
+      "product_name": "豌豆",
+      "province": "江苏",
+      "city": "南京",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "8.8",
+          "orderNo": "vjjklvbmy2cm4c8ch6",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "1"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "8.8",
+          "sample_count": "1",
+          "order_no": "vjjklvbmy2cm4c8ch6"
+        }
+      }
+    },
+    {
+      "product_code": "5xi_lan_hua",
+      "product_name": "西兰花",
+      "province": "山东",
+      "city": "济南",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "1.3",
+          "orderNo": "ae9yt88t2697crf4jb",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "2"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "1.3",
+          "sample_count": "2",
+          "order_no": "ae9yt88t2697crf4jb"
+        }
+      }
+    },
+    {
+      "product_code": "5sheng_cai",
+      "product_name": "生菜",
+      "province": "江苏",
+      "city": "南京",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "2.33",
+          "orderNo": "mub6jaeupwau5h9v3d",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "2"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "2.33",
+          "sample_count": "2",
+          "order_no": "mub6jaeupwau5h9v3d"
+        }
+      }
+    },
+    {
+      "product_code": "5qie_zi",
+      "product_name": "茄子",
+      "province": "山东",
+      "city": "潍坊",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "0.95",
+          "orderNo": "42vi3w1s9c1tniamyh",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "2"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "0.95",
+          "sample_count": "2",
+          "order_no": "42vi3w1s9c1tniamyh"
+        }
+      }
+    },
+    {
+      "product_code": "5dou_jiao",
+      "product_name": "豆角",
+      "province": "河北",
+      "city": "邯郸",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "2.32",
+          "orderNo": "zd47s35l3jjb5dv68j",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "7"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "2.32",
+          "sample_count": "7",
+          "order_no": "zd47s35l3jjb5dv68j"
+        }
+      }
+    },
+    {
+      "product_code": "5lian_ou",
+      "product_name": "莲藕",
+      "province": "湖北",
+      "city": "武汉",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "2.16",
+          "orderNo": "tbvhsrivttdpc8ntv5",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "7"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "2.16",
+          "sample_count": "7",
+          "order_no": "tbvhsrivttdpc8ntv5"
+        }
+      }
+    },
+    {
+      "product_code": "5xiang_cai",
+      "product_name": "香菜",
+      "province": "安徽",
+      "city": "合肥",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": "斤",
+          "avg": "4.06",
+          "orderNo": "8r4046c6rjy02m2vce",
+          "remark": "",
+          "ret_code": "0",
+          "sample": "2"
+        },
+        "price_info": {
+          "unit": "斤",
+          "avg_price": "4.06",
+          "sample_count": "2",
+          "order_no": "8r4046c6rjy02m2vce"
+        }
+      }
+    }
+  ],
+  "invalid_prices": [
+    {
+      "product_code": "5you_mai_cai",
+      "product_name": "油菜麦菜",
+      "province": "广东",
+      "city": "广州",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": null,
+          "avg": null,
+          "orderNo": "t2mwu60x7ihovkowh6",
+          "remark": "没有找到相关价格！",
+          "ret_code": "-1",
+          "sample": null
+        },
+        "price_info": {
+          "unit": null,
+          "avg_price": null,
+          "sample_count": null,
+          "order_no": "t2mwu60x7ihovkowh6"
+        }
+      }
+    },
+    {
+      "product_code": "5bo_cai",
+      "product_name": "菠菜",
+      "province": "北京",
+      "city": "北京",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": null,
+          "avg": null,
+          "orderNo": "l4ikmfuvss1g3vm2z1",
+          "remark": "没有找到相关价格！",
+          "ret_code": "-1",
+          "sample": null
+        },
+        "price_info": {
+          "unit": null,
+          "avg_price": null,
+          "sample_count": null,
+          "order_no": "l4ikmfuvss1g3vm2z1"
+        }
+      }
+    },
+    {
+      "product_code": "5kong_xin_cai",
+      "product_name": "空心菜",
+      "province": "浙江",
+      "city": "杭州",
+      "result": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "unit": null,
+          "avg": null,
+          "orderNo": "2q8qg5m0ymdg23pc7c",
+          "remark": "没有找到相关价格！",
+          "ret_code": "-1",
+          "sample": null
+        },
+        "price_info": {
+          "unit": null,
+          "avg_price": null,
+          "sample_count": null,
+          "order_no": "2q8qg5m0ymdg23pc7c"
+        }
+      }
+    }
+  ],
+  "price_statistics": {
+    "min_price": 0.95,
+    "max_price": 8.8,
+    "avg_price": 3.1314285714285712,
+    "total_value": 21.919999999999998
+  }
+}

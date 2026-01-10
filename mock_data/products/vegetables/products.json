@@ -1,0 +1,3022 @@
+{
+  "category": "蔬菜",
+  "category_code": "5",
+  "description": "蔬菜类农产品",
+  "total_products": 502,
+  "last_updated": "2026-01-04 19:37:58",
+  "data_source": "农产品行情API",
+  "products": [
+    {
+      "code": "5cai_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜苔"
+    },
+    {
+      "code": "5zhe_er_gen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "折耳根"
+    },
+    {
+      "code": "5wan_dou_jian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豌豆尖"
+    },
+    {
+      "code": "5wan_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豌豆"
+    },
+    {
+      "code": "5hong_suan_5_._0_gong_fen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红蒜5.0公分"
+    },
+    {
+      "code": "5bai_suan_5_._0_gong_fen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白蒜5.0公分"
+    },
+    {
+      "code": "5bai_suan_6_._0_gong_fen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白蒜6.0公分"
+    },
+    {
+      "code": "5hong_suan_6_._0_gong_fen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红蒜6.0公分"
+    },
+    {
+      "code": "5gou_qi_yi_ji",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "枸杞一级"
+    },
+    {
+      "code": "5lian_peng",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莲蓬"
+    },
+    {
+      "code": "5tiao_xing_la_jiao_gan_er_jing_tiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "条形辣椒干二荆条"
+    },
+    {
+      "code": "5tiao_xing_la_jiao_gan_xiao_mi_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "条形辣椒干小米椒"
+    },
+    {
+      "code": "5yuan_xing_la_jiao_gan_cao_mei_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆形辣椒干草莓椒"
+    },
+    {
+      "code": "5yuan_xing_la_jiao_gan_zi_dan_tou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆形辣椒干子弹头"
+    },
+    {
+      "code": "5xin_li_mei_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "心里美萝卜"
+    },
+    {
+      "code": "5ma_ti",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "马蹄"
+    },
+    {
+      "code": "5mo_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蘑菇"
+    },
+    {
+      "code": "5xiao_bai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小白菜"
+    },
+    {
+      "code": "5jiu_cai_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "韭菜花"
+    },
+    {
+      "code": "5jiu_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "韭苔"
+    },
+    {
+      "code": "5jie_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芥菜"
+    },
+    {
+      "code": "5xi_yang_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西洋芹"
+    },
+    {
+      "code": "5xiang_chun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香椿"
+    },
+    {
+      "code": "5qing_dong_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青冬瓜"
+    },
+    {
+      "code": "5guang_pi_huang_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "光皮黄瓜"
+    },
+    {
+      "code": "5he_lan_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荷兰豆"
+    },
+    {
+      "code": "5chang_qie_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "长茄子"
+    },
+    {
+      "code": "5yuan_qie_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆茄子"
+    },
+    {
+      "code": "5jian_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "尖椒"
+    },
+    {
+      "code": "5hong_jian_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红尖椒"
+    },
+    {
+      "code": "5yu_tou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芋头"
+    },
+    {
+      "code": "5fu_ding_yu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "福鼎芋"
+    },
+    {
+      "code": "5mao_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "毛豆"
+    },
+    {
+      "code": "5kong_xin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "空心菜"
+    },
+    {
+      "code": "5sheng_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "生菜"
+    },
+    {
+      "code": "5you_mai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "油麦菜"
+    },
+    {
+      "code": "5xi_lan_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西兰花"
+    },
+    {
+      "code": "5si_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "丝瓜"
+    },
+    {
+      "code": "5ku_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苦瓜"
+    },
+    {
+      "code": "5cai_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜瓜"
+    },
+    {
+      "code": "5jiao_bai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茭白"
+    },
+    {
+      "code": "5bi_ji",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荸荠"
+    },
+    {
+      "code": "5lian_ou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莲藕"
+    },
+    {
+      "code": "5xiang_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香菜"
+    },
+    {
+      "code": "5bo_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菠菜"
+    },
+    {
+      "code": "5qie_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茄子"
+    },
+    {
+      "code": "5dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豆角"
+    },
+    {
+      "code": "5yang_bai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "洋白菜"
+    },
+    {
+      "code": "5hu_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "胡萝卜"
+    },
+    {
+      "code": "5mu_er_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "木耳菜"
+    },
+    {
+      "code": "5cai_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜花"
+    },
+    {
+      "code": "5jiu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "韭菜"
+    },
+    {
+      "code": "5jiu_huang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "韭黄"
+    },
+    {
+      "code": "5suan_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒜薹"
+    },
+    {
+      "code": "5suan_miao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒜苗"
+    },
+    {
+      "code": "5nan_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "南瓜"
+    },
+    {
+      "code": "5da_suan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "大蒜"
+    },
+    {
+      "code": "5qing_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青椒"
+    },
+    {
+      "code": "5da_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "大葱"
+    },
+    {
+      "code": "5cong_tou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "葱头"
+    },
+    {
+      "code": "5hui_xiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茴香"
+    },
+    {
+      "code": "5lu_jian_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "绿尖椒"
+    },
+    {
+      "code": "5sheng_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "生姜"
+    },
+    {
+      "code": "5wo_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莴笋"
+    },
+    {
+      "code": "5dong_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "冬瓜"
+    },
+    {
+      "code": "5qing_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青笋"
+    },
+    {
+      "code": "5zhu_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "竹笋"
+    },
+    {
+      "code": "5dong_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "冬笋"
+    },
+    {
+      "code": "5yu_mi_bang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "玉米棒"
+    },
+    {
+      "code": "5bai_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白萝卜"
+    },
+    {
+      "code": "5da_bai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "大白菜"
+    },
+    {
+      "code": "5huang_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄瓜"
+    },
+    {
+      "code": "5qin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芹菜"
+    },
+    {
+      "code": "5shui_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "水萝卜"
+    },
+    {
+      "code": "5tu_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "土豆"
+    },
+    {
+      "code": "5xi_hong_shi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西红柿"
+    },
+    {
+      "code": "5ying_tao_xi_hong_shi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "樱桃西红柿"
+    },
+    {
+      "code": "5you_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "油菜"
+    },
+    {
+      "code": "5liang_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "良薯"
+    },
+    {
+      "code": "5cai_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜薹"
+    },
+    {
+      "code": "5luo_bu_si",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "萝卜丝"
+    },
+    {
+      "code": "5yin_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "银耳"
+    },
+    {
+      "code": "5mao_mu_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "毛木耳"
+    },
+    {
+      "code": "5hei_mu_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黑木耳"
+    },
+    {
+      "code": "5feng_wei_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "凤尾菇"
+    },
+    {
+      "code": "5bai_ling_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白灵菇"
+    },
+    {
+      "code": "5ji_tui_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鸡腿菇"
+    },
+    {
+      "code": "5cha_shu_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茶树菇"
+    },
+    {
+      "code": "5hou_tou_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "猴头菇"
+    },
+    {
+      "code": "5xing_bao_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "杏鲍菇"
+    },
+    {
+      "code": "5cao_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "草菇"
+    },
+    {
+      "code": "5gou_qi_er_ji",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "枸杞二级"
+    },
+    {
+      "code": "5hong_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红萝卜"
+    },
+    {
+      "code": "5fo_shou_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "佛手瓜"
+    },
+    {
+      "code": "5shan_yao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山药"
+    },
+    {
+      "code": "5ping_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "平菇"
+    },
+    {
+      "code": "5jin_zhen_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "金针菇"
+    },
+    {
+      "code": "5ci_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "慈菇"
+    },
+    {
+      "code": "5hu_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "瓠子"
+    },
+    {
+      "code": "5hong_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红椒"
+    },
+    {
+      "code": "5tong_hao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茼蒿"
+    },
+    {
+      "code": "5la_jiao_gan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "辣椒干"
+    },
+    {
+      "code": "5xian_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苋菜"
+    },
+    {
+      "code": "5huang_dou_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄豆芽"
+    },
+    {
+      "code": "5lu_dou_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "绿豆芽"
+    },
+    {
+      "code": "5cai_yong_xian_ren_zhang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜用仙人掌"
+    },
+    {
+      "code": "5xiang_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香菇"
+    },
+    {
+      "code": "5xi_hu_lu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西葫芦"
+    },
+    {
+      "code": "5xiao_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小葱"
+    },
+    {
+      "code": "5jiang_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豇豆"
+    },
+    {
+      "code": "5wan_dou_miao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豌豆苗"
+    },
+    {
+      "code": "5xiang_chun_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香椿芽"
+    },
+    {
+      "code": "5dou_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豆芽"
+    },
+    {
+      "code": "5ci_lao_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "刺老芽"
+    },
+    {
+      "code": "5yu_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芋芽"
+    },
+    {
+      "code": "5long_bai_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "龙柏芽"
+    },
+    {
+      "code": "5sha_song_jian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "沙松尖"
+    },
+    {
+      "code": "5mu_lan_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "木兰芽"
+    },
+    {
+      "code": "5mu_xu_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苜蓿芽"
+    },
+    {
+      "code": "5hua_sheng_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "花生芽"
+    },
+    {
+      "code": "5luo_bu_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "萝卜芽"
+    },
+    {
+      "code": "5hua_jiao_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "花椒芽"
+    },
+    {
+      "code": "5you_kui_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "油葵芽"
+    },
+    {
+      "code": "5song_liu_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松柳芽"
+    },
+    {
+      "code": "5gou_qi_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "枸杞芽"
+    },
+    {
+      "code": "5fo_shou_gua_teng_jian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "佛手瓜藤尖"
+    },
+    {
+      "code": "5qiao_mai_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荞麦芽"
+    },
+    {
+      "code": "5liu_hao_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "柳蒿芽"
+    },
+    {
+      "code": "5sang_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "桑芽"
+    },
+    {
+      "code": "5xiao_mai_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小麦芽"
+    },
+    {
+      "code": "5hong_shu_ye_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红薯叶菜"
+    },
+    {
+      "code": "5ci_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "刺芹"
+    },
+    {
+      "code": "5jin_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "金花菜"
+    },
+    {
+      "code": "5ma_lan_tou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "马兰头"
+    },
+    {
+      "code": "5zi_bei_tian_kui",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫背天葵"
+    },
+    {
+      "code": "5jue_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蕨菜"
+    },
+    {
+      "code": "5zi_su",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫苏"
+    },
+    {
+      "code": "5di_lian_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "地莲花"
+    },
+    {
+      "code": "5bing_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "冰草"
+    },
+    {
+      "code": "5ku_ju",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苦菊"
+    },
+    {
+      "code": "5shan_ye_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山野菜"
+    },
+    {
+      "code": "5nan_gua_teng",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "南瓜藤"
+    },
+    {
+      "code": "5fa_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "发菜"
+    },
+    {
+      "code": "5chun_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莼菜"
+    },
+    {
+      "code": "5yu_xing_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鱼腥草"
+    },
+    {
+      "code": "5xiang_mao_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香茅草"
+    },
+    {
+      "code": "5di_pi_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "地皮菜"
+    },
+    {
+      "code": "5ma_chi_xian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "马齿苋"
+    },
+    {
+      "code": "5bao_ta_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "宝塔菜"
+    },
+    {
+      "code": "5xiang_ya_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "象牙菜"
+    },
+    {
+      "code": "5jiu_xin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "救心菜"
+    },
+    {
+      "code": "5gong_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "贡菜"
+    },
+    {
+      "code": "5shan_su_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山苏菜"
+    },
+    {
+      "code": "5shan_hu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "珊瑚菜"
+    },
+    {
+      "code": "5mi_die_xiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "迷迭香"
+    },
+    {
+      "code": "5diao_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "刁草"
+    },
+    {
+      "code": "5zong_bao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "棕包"
+    },
+    {
+      "code": "5yun_can",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "云参"
+    },
+    {
+      "code": "5la_gen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "辣根"
+    },
+    {
+      "code": "5ye_lian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "野莲"
+    },
+    {
+      "code": "5ku_chu_guo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苦楮果"
+    },
+    {
+      "code": "5ci_wu_jia_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "刺五加菜"
+    },
+    {
+      "code": "5yang_ji",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "洋蓟"
+    },
+    {
+      "code": "5yin_tiao_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "银条菜"
+    },
+    {
+      "code": "5ku_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苦菜"
+    },
+    {
+      "code": "5shan_lu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山露菜"
+    },
+    {
+      "code": "5shan_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山萮菜"
+    },
+    {
+      "code": "5bai_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白花菜"
+    },
+    {
+      "code": "5la_mu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "辣木菜"
+    },
+    {
+      "code": "5xue_ying_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "雪樱子"
+    },
+    {
+      "code": "5lang_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "郎菜"
+    },
+    {
+      "code": "5jian_peng_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "碱蓬草"
+    },
+    {
+      "code": "5yu_qian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "榆钱"
+    },
+    {
+      "code": "5huo_lian_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "火镰菜"
+    },
+    {
+      "code": "5cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "簕菜"
+    },
+    {
+      "code": "5ren_can_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "人参菜"
+    },
+    {
+      "code": "5dong_han_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "冬寒菜"
+    },
+    {
+      "code": "5yu_geng",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芋梗"
+    },
+    {
+      "code": "5xiang_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芗草"
+    },
+    {
+      "code": "5qing_ming_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "清明菜"
+    },
+    {
+      "code": "5pu_gong_ying_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒲公英菜"
+    },
+    {
+      "code": "5luo_le",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "罗勒"
+    },
+    {
+      "code": "5shang_li_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "伤力草"
+    },
+    {
+      "code": "5la_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "辣椒"
+    },
+    {
+      "code": "5qiu_kui",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "秋葵"
+    },
+    {
+      "code": "5xian_yu_mi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲜玉米"
+    },
+    {
+      "code": "5dao_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "刀豆"
+    },
+    {
+      "code": "5si_ji_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "四季豆"
+    },
+    {
+      "code": "5bian_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "扁豆"
+    },
+    {
+      "code": "5si_leng_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "四棱豆"
+    },
+    {
+      "code": "5bai_yu_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白玉豆"
+    },
+    {
+      "code": "5gou_zhao_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "狗爪豆"
+    },
+    {
+      "code": "5shui_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "水芹"
+    },
+    {
+      "code": "5ou_dai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "藕带"
+    },
+    {
+      "code": "5xian_qian_shi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲜芡实"
+    },
+    {
+      "code": "5xing_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荇菜"
+    },
+    {
+      "code": "5xu_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "浒苔"
+    },
+    {
+      "code": "5pu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒲菜"
+    },
+    {
+      "code": "5suan_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒜苔"
+    },
+    {
+      "code": "5yang_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "洋葱"
+    },
+    {
+      "code": "5hong_cong_tou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红葱头"
+    },
+    {
+      "code": "5tou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "藠头"
+    },
+    {
+      "code": "5yang_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "洋姜"
+    },
+    {
+      "code": "5cong_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "葱仔"
+    },
+    {
+      "code": "5ye_suan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "野蒜"
+    },
+    {
+      "code": "5yang_he",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "阳荷"
+    },
+    {
+      "code": "5hong_qiu_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红球姜"
+    },
+    {
+      "code": "5sha_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "沙姜"
+    },
+    {
+      "code": "5shan_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山姜"
+    },
+    {
+      "code": "5nan_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "南姜"
+    },
+    {
+      "code": "5feng_jiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "风姜"
+    },
+    {
+      "code": "5sha_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "沙葱"
+    },
+    {
+      "code": "5cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茖葱"
+    },
+    {
+      "code": "5jin_si_jiao_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "金丝绞瓜"
+    },
+    {
+      "code": "5hu_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "瓠瓜"
+    },
+    {
+      "code": "5di_pu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "地蒲"
+    },
+    {
+      "code": "5hu_lu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "葫芦"
+    },
+    {
+      "code": "5du_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "杜瓜"
+    },
+    {
+      "code": "5lu_bao_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "绿宝瓜"
+    },
+    {
+      "code": "5she_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蛇瓜"
+    },
+    {
+      "code": "5hong_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红瓜"
+    },
+    {
+      "code": "5song_shu_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松树菌"
+    },
+    {
+      "code": "5yuan_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "元蘑"
+    },
+    {
+      "code": "5shan_hu_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "珊瑚菌"
+    },
+    {
+      "code": "5lu_rong_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鹿茸菇"
+    },
+    {
+      "code": "5li_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "栗蘑"
+    },
+    {
+      "code": "5long_zhao_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "龙爪菇"
+    },
+    {
+      "code": "5he_ling_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荷灵菇"
+    },
+    {
+      "code": "5hai_xian_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "海鲜菇"
+    },
+    {
+      "code": "5mao_jian_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "毛尖蘑"
+    },
+    {
+      "code": "5ji_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "姬菇"
+    },
+    {
+      "code": "5he_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "褐蘑"
+    },
+    {
+      "code": "5zhu_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "竹菌"
+    },
+    {
+      "code": "5zi_hua_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫花菌"
+    },
+    {
+      "code": "5bai_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白菌"
+    },
+    {
+      "code": "5da_qiu_gai_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "大球盖菇"
+    },
+    {
+      "code": "5huang_jin_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄金菇"
+    },
+    {
+      "code": "5song_lu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松露"
+    },
+    {
+      "code": "5song_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松蘑"
+    },
+    {
+      "code": "5yin_pan_mo_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "银盘蘑菇"
+    },
+    {
+      "code": "5song_ru_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松乳菇"
+    },
+    {
+      "code": "5zhu_du_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "猪肚菇"
+    },
+    {
+      "code": "5hua_zi_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "滑子菇"
+    },
+    {
+      "code": "5zhen_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "榛蘑"
+    },
+    {
+      "code": "5qing_gang_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青杠菌"
+    },
+    {
+      "code": "5ji_you_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鸡油菌"
+    },
+    {
+      "code": "5e_dan_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鹅蛋菌"
+    },
+    {
+      "code": "5qing_tou_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青头菌"
+    },
+    {
+      "code": "5gan_ba_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "干巴菌"
+    },
+    {
+      "code": "5hu_nai_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "虎奶菇"
+    },
+    {
+      "code": "5hong_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红菇"
+    },
+    {
+      "code": "5ji_cong_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鸡枞菌"
+    },
+    {
+      "code": "5yang_du_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "羊肚菌"
+    },
+    {
+      "code": "5shuang_bao_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "双孢菇"
+    },
+    {
+      "code": "5li_zhi_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荔枝菌"
+    },
+    {
+      "code": "5jian_shou_qing",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "见手青"
+    },
+    {
+      "code": "5bai_cong_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白葱菌"
+    },
+    {
+      "code": "5song_rong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "姫松茸"
+    },
+    {
+      "code": "5nai_jiang_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "奶浆菌"
+    },
+    {
+      "code": "5mu_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "木耳"
+    },
+    {
+      "code": "5song_rong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松茸"
+    },
+    {
+      "code": "5niu_gan_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "牛肝菌"
+    },
+    {
+      "code": "5zhu_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "竹荪"
+    },
+    {
+      "code": "5mi_huan_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "密环菌"
+    },
+    {
+      "code": "5hua_lian_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "花脸蘑"
+    },
+    {
+      "code": "5xie_wei_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蟹味菇"
+    },
+    {
+      "code": "5shu_qiu_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "树秋菌"
+    },
+    {
+      "code": "5bo_pi_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "剥皮菇"
+    },
+    {
+      "code": "5liu_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "柳花菜"
+    },
+    {
+      "code": "5yang_du_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "羊肚耳"
+    },
+    {
+      "code": "5xiu_qiu_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "绣球菌"
+    },
+    {
+      "code": "5xiang_gu_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香菇脚"
+    },
+    {
+      "code": "5bai_yu_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白玉菇"
+    },
+    {
+      "code": "5bao_yu_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲍鱼菇"
+    },
+    {
+      "code": "5ji_song_rong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "姬松茸"
+    },
+    {
+      "code": "5wu_mi_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "乌米菌"
+    },
+    {
+      "code": "5xia_mi_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "虾米菇"
+    },
+    {
+      "code": "5ma_bo_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "马勃菇"
+    },
+    {
+      "code": "5shi_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "石耳"
+    },
+    {
+      "code": "5yu_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "榆耳"
+    },
+    {
+      "code": "5xiong_zhang_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "熊掌菇"
+    },
+    {
+      "code": "5bai_can_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白参菌"
+    },
+    {
+      "code": "5ma_an_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "马鞍菌"
+    },
+    {
+      "code": "5liu_huang_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "硫磺菌"
+    },
+    {
+      "code": "5niu_she_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "牛舌菌"
+    },
+    {
+      "code": "5shan_bei_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "扇贝菇"
+    },
+    {
+      "code": "5xiao_huang_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小黄蘑"
+    },
+    {
+      "code": "5si_zhuang_chi_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "思壮赤菇"
+    },
+    {
+      "code": "5hu_zhang_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "虎掌菌"
+    },
+    {
+      "code": "5hua_bo_guan_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "桦剥管菌"
+    },
+    {
+      "code": "5yin_kong_jun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "隐孔菌"
+    },
+    {
+      "code": "5bei_chong_cao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "北虫草"
+    },
+    {
+      "code": "5hong_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红蘑"
+    },
+    {
+      "code": "5xian_bai_he",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲜百合"
+    },
+    {
+      "code": "5lu_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芦笋"
+    },
+    {
+      "code": "5luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "萝卜"
+    },
+    {
+      "code": "5ge_gen",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "葛根"
+    },
+    {
+      "code": "5mo_yu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "魔芋"
+    },
+    {
+      "code": "5mu_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "木薯"
+    },
+    {
+      "code": "5liang_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "凉薯"
+    },
+    {
+      "code": "5hong_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红薯"
+    },
+    {
+      "code": "5zi_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫薯"
+    },
+    {
+      "code": "5ban_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "板薯"
+    },
+    {
+      "code": "5pan_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "盘菜"
+    },
+    {
+      "code": "5guang_yu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "广芋"
+    },
+    {
+      "code": "5tu_er_tiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "土耳苕"
+    },
+    {
+      "code": "5nuo_mi_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "糯米薯"
+    },
+    {
+      "code": "5jiang_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "姜薯"
+    },
+    {
+      "code": "5zhu_yu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "竹芋"
+    },
+    {
+      "code": "5mao_shu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "毛薯"
+    },
+    {
+      "code": "5pie_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苤蓝"
+    },
+    {
+      "code": "5hua_ye_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "花椰菜"
+    },
+    {
+      "code": "5bao_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "包菜"
+    },
+    {
+      "code": "5jie_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芥蓝"
+    },
+    {
+      "code": "5bai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白菜"
+    },
+    {
+      "code": "5wa_wa_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "娃娃菜"
+    },
+    {
+      "code": "5tian_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "甜菜"
+    },
+    {
+      "code": "5huang_xin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄心菜"
+    },
+    {
+      "code": "5luo_bu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "萝卜菜"
+    },
+    {
+      "code": "5ji_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荠菜"
+    },
+    {
+      "code": "5er_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "儿菜"
+    },
+    {
+      "code": "5dou_ban_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豆瓣菜"
+    },
+    {
+      "code": "5li_hao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "藜蒿"
+    },
+    {
+      "code": "5si_gua_jian",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "丝瓜尖"
+    },
+    {
+      "code": "5ta_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "塌菜"
+    },
+    {
+      "code": "5fan_xing",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "番杏"
+    },
+    {
+      "code": "5yu_lan_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "玉兰菜"
+    },
+    {
+      "code": "5shui_jing_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "水晶菜"
+    },
+    {
+      "code": "5ma_ye_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "麻叶菜"
+    },
+    {
+      "code": "5zi_song",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫菘"
+    },
+    {
+      "code": "5yin_si_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "银丝菜"
+    },
+    {
+      "code": "5hong_ju_ju",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红菊苣"
+    },
+    {
+      "code": "5huang_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄花菜"
+    },
+    {
+      "code": "5ye_lan_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "夜兰花"
+    },
+    {
+      "code": "5ye_xiang_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "夜香花"
+    },
+    {
+      "code": "5huai_shu_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "槐树花"
+    },
+    {
+      "code": "5zhai_meng_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "摘蒙花"
+    },
+    {
+      "code": "5huang_gua_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄瓜花"
+    },
+    {
+      "code": "5nan_gua_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "南瓜花"
+    },
+    {
+      "code": "5ku_ci_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苦刺花"
+    },
+    {
+      "code": "5he_tao_hua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "核桃花"
+    },
+    {
+      "code": "5qing_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青萝卜"
+    },
+    {
+      "code": "5yuan_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆葱"
+    },
+    {
+      "code": "5qing_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青瓜"
+    },
+    {
+      "code": "5pu_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒲子"
+    },
+    {
+      "code": "5xi_hong_shi_er_deng",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西红柿二等"
+    },
+    {
+      "code": "5xiang_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "香芹"
+    },
+    {
+      "code": "5qiu_sheng_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "球生菜"
+    },
+    {
+      "code": "5peng_ha_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蓬哈菜"
+    },
+    {
+      "code": "5kuai_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "快胶"
+    },
+    {
+      "code": "5qing_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青菜"
+    },
+    {
+      "code": "5hong_pao_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红泡椒"
+    },
+    {
+      "code": "5hui_xiang_miao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茴香苗"
+    },
+    {
+      "code": "5xi_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西芹"
+    },
+    {
+      "code": "5dou_miao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豆苗"
+    },
+    {
+      "code": "5zi_gan_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫甘蓝"
+    },
+    {
+      "code": "5ou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "藕"
+    },
+    {
+      "code": "5lu_hao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芦蒿"
+    },
+    {
+      "code": "5xin_li_mei",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "心里美"
+    },
+    {
+      "code": "5qing_gan_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青甘蓝"
+    },
+    {
+      "code": "5bian_pu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "扁蒲"
+    },
+    {
+      "code": "5jiu_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "韭芽"
+    },
+    {
+      "code": "5bao_xin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "包心菜"
+    },
+    {
+      "code": "5sheng_cai_qiu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "生菜球"
+    },
+    {
+      "code": "5cao_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "草茭"
+    },
+    {
+      "code": "5suan_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒜芽"
+    },
+    {
+      "code": "5hong_xian_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红苋菜"
+    },
+    {
+      "code": "5xiao_qin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小芹菜"
+    },
+    {
+      "code": "5juan_xin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "卷心菜"
+    },
+    {
+      "code": "5cai_xin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜心"
+    },
+    {
+      "code": "5huang_yang_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄洋葱"
+    },
+    {
+      "code": "5lian_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莲菜"
+    },
+    {
+      "code": "5mei_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "美芹"
+    },
+    {
+      "code": "5qiu_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "球葱"
+    },
+    {
+      "code": "5leng_si_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "棱丝瓜"
+    },
+    {
+      "code": "5xi_hong_shi_yi_deng",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西红柿一等"
+    },
+    {
+      "code": "5bao_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苞菜"
+    },
+    {
+      "code": "5zi_yuan_qie",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫圆茄"
+    },
+    {
+      "code": "5bai_dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白豆角"
+    },
+    {
+      "code": "5qing_jiu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青韭"
+    },
+    {
+      "code": "5chang_dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "长豆角"
+    },
+    {
+      "code": "5jia_dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "架豆角"
+    },
+    {
+      "code": "5yuan_bai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆白菜"
+    },
+    {
+      "code": "5gan_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "甘蓝"
+    },
+    {
+      "code": "5shi_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "柿椒"
+    },
+    {
+      "code": "5suan_huang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蒜黄"
+    },
+    {
+      "code": "5jiao_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "角瓜"
+    },
+    {
+      "code": "5wo_ju",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莴苣"
+    },
+    {
+      "code": "5hu_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "葫萝卜"
+    },
+    {
+      "code": "5shang_hai_qing",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "上海青"
+    },
+    {
+      "code": "5ji_mao_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鸡毛菜"
+    },
+    {
+      "code": "5ju_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菊花菜"
+    },
+    {
+      "code": "5hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "花菜"
+    },
+    {
+      "code": "5yuan_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆椒"
+    },
+    {
+      "code": "5jie_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芥兰"
+    },
+    {
+      "code": "5xiao_huang_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小黄瓜"
+    },
+    {
+      "code": "5huang_jiu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄韭"
+    },
+    {
+      "code": "5jin_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "金瓜"
+    },
+    {
+      "code": "5hong_yang_cong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红洋葱"
+    },
+    {
+      "code": "5yu_yi_gan_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "羽衣甘蓝"
+    },
+    {
+      "code": "5cai_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "彩椒"
+    },
+    {
+      "code": "5song_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "松花菜"
+    },
+    {
+      "code": "5niu_nai_cai_xin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "牛奶菜心"
+    },
+    {
+      "code": "5xue_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "雪菜"
+    },
+    {
+      "code": "5he_lan_tu_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荷兰土豆"
+    },
+    {
+      "code": "5qi_ta_qin_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "其他芹菜"
+    },
+    {
+      "code": "5qiu_xing_sheng_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "球型生菜"
+    },
+    {
+      "code": "5qing_nan_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青南瓜"
+    },
+    {
+      "code": "5ben_si_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "本丝瓜"
+    },
+    {
+      "code": "5xiao_wa_wa_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小娃娃菜"
+    },
+    {
+      "code": "5zhen_zhu_dou_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "珍珠豆芽"
+    },
+    {
+      "code": "5bai_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白芹"
+    },
+    {
+      "code": "5long_xu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "龙须菜"
+    },
+    {
+      "code": "5gao_yuan_jie_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "高原芥蓝"
+    },
+    {
+      "code": "5lao_huang_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "老黄瓜"
+    },
+    {
+      "code": "5zi_cai_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫菜苔"
+    },
+    {
+      "code": "5hei_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黑菜"
+    },
+    {
+      "code": "5chun_dong_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "春冬笋"
+    },
+    {
+      "code": "5jing_lu_hao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "净芦蒿"
+    },
+    {
+      "code": "5sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "笋"
+    },
+    {
+      "code": "5sun_rou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "笋肉"
+    },
+    {
+      "code": "5can_dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蚕豆角"
+    },
+    {
+      "code": "5pi_qie_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "皮茄子"
+    },
+    {
+      "code": "5pi_ya_zi",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "皮芽子"
+    },
+    {
+      "code": "5yun_dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芸豆角"
+    },
+    {
+      "code": "5bei_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "北瓜"
+    },
+    {
+      "code": "5gan_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "甘兰"
+    },
+    {
+      "code": "5cai_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜笋"
+    },
+    {
+      "code": "5chou_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "臭菜"
+    },
+    {
+      "code": "5jin_si_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "金丝瓜"
+    },
+    {
+      "code": "5ku_ju",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "苦炬"
+    },
+    {
+      "code": "5luo_bu_ding",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "萝卜丁"
+    },
+    {
+      "code": "5xiao_luo_bu_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小萝卜菜"
+    },
+    {
+      "code": "5yang_hua_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "扬花萝卜"
+    },
+    {
+      "code": "5jing_wo_ju",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "净莴苣"
+    },
+    {
+      "code": "5ma_lan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "马兰"
+    },
+    {
+      "code": "5xi_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "细菜"
+    },
+    {
+      "code": "5zi_jiao_ye",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "紫角叶"
+    },
+    {
+      "code": "5hu_lu_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "葫芦瓜"
+    },
+    {
+      "code": "5zhu_ye_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "竹叶菜"
+    },
+    {
+      "code": "5ying_tao_fan_qie",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "樱桃番茄"
+    },
+    {
+      "code": "5yao_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "药芹"
+    },
+    {
+      "code": "5xiao_dou_ya",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小豆芽"
+    },
+    {
+      "code": "5xin_tu_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "新土豆"
+    },
+    {
+      "code": "5sheng_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "生瓜"
+    },
+    {
+      "code": "5qing_xian_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "青苋菜"
+    },
+    {
+      "code": "5ling",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菱"
+    },
+    {
+      "code": "5hong_xin_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红心萝卜"
+    },
+    {
+      "code": "5hong_la_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红辣椒"
+    },
+    {
+      "code": "5da_yuan_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "大圆椒"
+    },
+    {
+      "code": "5mao_bai_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "毛白菜"
+    },
+    {
+      "code": "5dou_ya_lu_dou",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豆芽绿豆"
+    },
+    {
+      "code": "5qiu_jing_hui_xiang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "球茎茴香"
+    },
+    {
+      "code": "5huang_nan_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄南瓜"
+    },
+    {
+      "code": "5cai_se_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "彩色椒"
+    },
+    {
+      "code": "5ci_huang_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "刺黄瓜"
+    },
+    {
+      "code": "5bai_geng_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白梗菜"
+    },
+    {
+      "code": "5da_tou_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "大头菜"
+    },
+    {
+      "code": "5gao_yuan_wa_wa_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "高原娃娃菜"
+    },
+    {
+      "code": "5zha_lu_sun",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "扎芦笋"
+    },
+    {
+      "code": "5shui_sun_gan",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "水笋干"
+    },
+    {
+      "code": "5lian_hua_bai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "莲花白"
+    },
+    {
+      "code": "5he_lan_huang_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "荷兰黄瓜"
+    },
+    {
+      "code": "5xiao_qing_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小青菜"
+    },
+    {
+      "code": "5guang_dong_cai_xin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "广东菜心"
+    },
+    {
+      "code": "5shan_yu_teng",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "山芋藤"
+    },
+    {
+      "code": "5jing_jiao_bai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "净茭白"
+    },
+    {
+      "code": "5mi_ni_nan_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "迷你南瓜"
+    },
+    {
+      "code": "5ri_ben_nan_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "日本南瓜"
+    },
+    {
+      "code": "5mian_qie",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "棉茄"
+    },
+    {
+      "code": "5an_qin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "岸芹"
+    },
+    {
+      "code": "5wan_dou_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "豌豆角"
+    },
+    {
+      "code": "5lu_hua_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "绿花菜"
+    },
+    {
+      "code": "5yuan_qie",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "圆茄"
+    },
+    {
+      "code": "5xiao_dong_gua",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小冬瓜"
+    },
+    {
+      "code": "5yue_cai_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "粤菜苔"
+    },
+    {
+      "code": "5huang_qiu_kui",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "黄秋葵"
+    },
+    {
+      "code": "5weng_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蕹菜"
+    },
+    {
+      "code": "5hong_cai_tai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "红菜苔"
+    },
+    {
+      "code": "5mi_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "密椒"
+    },
+    {
+      "code": "5niu_bang",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "牛蒡"
+    },
+    {
+      "code": "5ben_bo_cai",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "本菠菜"
+    },
+    {
+      "code": "5yi_dian_hong_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "一点红萝卜"
+    },
+    {
+      "code": "5cai_jiao",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜椒"
+    },
+    {
+      "code": "5jie_ge_da",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "芥疙瘩"
+    },
+    {
+      "code": "5xue_li_hong",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "雪里红"
+    },
+    {
+      "code": "5xi_hu_lu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "西胡芦"
+    },
+    {
+      "code": "5xiao_hong_luo_bu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "小红萝卜"
+    },
+    {
+      "code": "5cai_xin",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "菜芯"
+    },
+    {
+      "code": "5xiu_zhen_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "秀珍菇"
+    },
+    {
+      "code": "5di_ping_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "地平菇"
+    },
+    {
+      "code": "5mo_ru",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "蘑茹"
+    },
+    {
+      "code": "5ci_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "茨菇"
+    },
+    {
+      "code": "5xian_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲜蘑"
+    },
+    {
+      "code": "5ping_mo_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "平蘑菇"
+    },
+    {
+      "code": "5hua_zi_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "滑子蘑"
+    },
+    {
+      "code": "5jin_zhen_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "金针蘑"
+    },
+    {
+      "code": "5xian_hei_mu_er",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲜黑木耳"
+    },
+    {
+      "code": "5dai_gen_mo_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "带根蘑菇"
+    },
+    {
+      "code": "5kou_mo",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "口蘑"
+    },
+    {
+      "code": "5bai_jin_zhen_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "白金针菇"
+    },
+    {
+      "code": "5bao_gu",
+      "genus_code": "5",
+      "genus": "蔬菜",
+      "name": "鲍菇"
+    }
+  ]
+}

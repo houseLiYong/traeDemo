@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:40",
+  "product_code": "5xi_lan_hua",
+  "product_name": "西兰花",
+  "region": {
+    "province": "山东",
+    "city": "济南"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": "斤",
+      "avg": "1.3",
+      "orderNo": "ae9yt88t2697crf4jb",
+      "remark": "",
+      "ret_code": "0",
+      "sample": "2"
+    },
+    "price_info": {
+      "unit": "斤",
+      "avg_price": "1.3",
+      "sample_count": "2",
+      "order_no": "ae9yt88t2697crf4jb"
+    }
+  }
+}

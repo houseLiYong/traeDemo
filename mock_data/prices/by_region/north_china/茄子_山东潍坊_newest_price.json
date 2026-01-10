@@ -1,0 +1,31 @@
+{
+  "fetch_time": "2026-01-04 20:25:01",
+  "product_name": "茄子",
+  "province": "山东",
+  "city": "潍坊",
+  "region_code": "north_china",
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "orderNo": "aq3bp7ginmwremrcth",
+      "remark": "",
+      "list": [
+        {
+          "date": "2020-09-26",
+          "unit": "斤",
+          "address": "山东潍坊市青州市",
+          "money": 0.6
+        },
+        {
+          "date": "2021-01-21",
+          "unit": "斤",
+          "address": "山东潍坊市寿光市",
+          "money": 1.3
+        }
+      ],
+      "ret_code": "0"
+    }
+  }
+}

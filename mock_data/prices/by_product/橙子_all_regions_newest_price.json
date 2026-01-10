@@ -1,0 +1,23 @@
+{
+  "product_name": "橙子",
+  "last_updated": "2026-01-04 20:25:12",
+  "regions": [
+    {
+      "province": "江西",
+      "city": "赣州",
+      "region_code": "east_china",
+      "fetch_time": "2026-01-04 20:25:12",
+      "api_response": {
+        "msg": "成功",
+        "success": true,
+        "code": 200,
+        "data": {
+          "orderNo": "yiwjqqoy9zltyanx72",
+          "remark": "没有找到！",
+          "list": null,
+          "ret_code": "-1"
+        }
+      }
+    }
+  ]
+}

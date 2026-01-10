@@ -1,0 +1,28 @@
+{
+  "fetch_time": "2026-01-04 19:48:47",
+  "product_code": "5kong_xin_cai",
+  "product_name": "空心菜",
+  "region": {
+    "province": "浙江",
+    "city": "杭州"
+  },
+  "api_response": {
+    "msg": "成功",
+    "success": true,
+    "code": 200,
+    "data": {
+      "unit": null,
+      "avg": null,
+      "orderNo": "2q8qg5m0ymdg23pc7c",
+      "remark": "没有找到相关价格！",
+      "ret_code": "-1",
+      "sample": null
+    },
+    "price_info": {
+      "unit": null,
+      "avg_price": null,
+      "sample_count": null,
+      "order_no": "2q8qg5m0ymdg23pc7c"
+    }
+  }
+}
